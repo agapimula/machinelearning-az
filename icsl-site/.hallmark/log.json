@@ -1,0 +1,29 @@
+[
+ {
+  "shape": "Conversational FAQ",
+  "theme": "midnight",
+  "axes": "dark/grotesk-sans/cool",
+  "hero": "Index",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "photographs",
+  "photos": [
+   "neumann-u87-studio",
+   "console-faders"
+  ],
+  "entry": "index.html",
+  "sections": [
+   "hero index",
+   "full-bleed photo",
+   "faq",
+   "switcher",
+   "booking close",
+   "footer"
+  ],
+  "signature": "bookable rooms and services as the hero index",
+  "waived": [],
+  "prompt": "ICSL production company Iqaluit landing page",
+  "date": "2026-12-03",
+  "mode": "build"
+ }
+]
