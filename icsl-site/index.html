@@ -2,25 +2,26 @@
 <html lang="en-CA">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Recording Studio &amp; Video Production in Iqaluit, Nunavut | ICSL</title>
 <meta name="description" content="Inuit Communications Systems Ltd. (ICSL) in Iqaluit, Nunavut: rent a soundproof recording studio, audio booth, edit suites and production equipment, or hire us to film and edit your video.">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#0b1022">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#07090c">
 <!-- <link rel="canonical" href="https://YOUR-DOMAIN/"> add once the domain is chosen -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Inuit Communications Systems Ltd.">
 <meta property="og:title" content="Recording studio and video production in Iqaluit, Nunavut">
 <meta property="og:description" content="Soundproof studio, audio booth, edit suites and equipment rental in Iqaluit, plus video production and editing by ICSL.">
-<meta property="og:image" content="img/studio-microphone-1920.jpg">
+<meta property="og:image" content="img/hd/aurora-iqaluit-1920.webp">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1280">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="geo.region" content="CA-NU">
-<meta name="geo.placename" content="Iqaluit">
+<meta name="geo.region" content="CA-NU"><meta name="geo.placename" content="Iqaluit"><meta name="geo.position" content="63.7467;-68.5170">
+<link rel="preload" as="image" href="img/hd/aurora-iqaluit-1920.webp" imagesrcset="img/hd/aurora-iqaluit-960.webp 960w, img/hd/aurora-iqaluit-1920.webp 1920w, img/hd/aurora-iqaluit-3840.webp 3840w" imagesizes="100vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@100,400;100,500;125,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="page.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,8 +29,9 @@
   "name": "Inuit Communications Systems Ltd.",
   "alternateName": "ICSL",
   "description": "Production company in Iqaluit, Nunavut with a soundproof recording studio, audio booth and edit suites for rent, production equipment rental, and video production and editing services.",
-  "image": "img/studio-microphone-1920.jpg",
+  "image": "img/hd/aurora-iqaluit-1920.webp",
   "address": { "@type": "PostalAddress", "addressLocality": "Iqaluit", "addressRegion": "NU", "addressCountry": "CA" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 63.7467, "longitude": -68.5170 },
   "areaServed": [{ "@type": "City", "name": "Iqaluit" }, { "@type": "AdministrativeArea", "name": "Nunavut" }],
   "knowsAbout": ["video production", "video editing", "audio recording", "voice-over recording", "podcast recording"],
   "hasOfferCatalog": {
@@ -59,171 +61,199 @@
   ]
 }
 </script>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
 
-<header class="nav">
-  <div class="container nav__bar">
-    <a class="nav__mark" href="#main" aria-label="ICSL, Inuit Communications Systems Ltd., home">ICSL</a>
+<header class="nav" data-nav>
+  <div class="wrap nav__bar">
+    <a class="nav__mark" href="#top" aria-label="ICSL, Inuit Communications Systems Ltd., home"><span>ICSL</span><small>Inuit Communications Systems Ltd.</small></a>
     <nav class="nav__links" aria-label="Main">
       <a href="#services">Services</a>
+      <a href="#studio">The studio</a>
+      <a href="#iqaluit">Iqaluit</a>
       <a href="#questions">Questions</a>
-      <a href="#location">Location</a>
-      <a class="btn btn--primary" href="#book">Book the studio</a>
     </nav>
+    <a class="btn btn--light nav__cta" href="#book">Book the studio</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><span></span><span></span></button>
   </div>
 </header>
+<div class="sheet" id="sheet">
+  <a href="#services">Services</a><a href="#studio">The studio</a><a href="#iqaluit">Iqaluit</a><a href="#questions">Questions</a><a href="#book">Book the studio</a>
+</div>
 
 <main id="main">
-  <section class="hero" aria-labelledby="hero-h">
-    <div class="container hero__grid">
-      <div class="settle">
-        <h1 id="hero-h">Recording studio and video production in Iqaluit</h1>
-        <p class="lead">Book our soundproof studio and edit suites, or hire our crew.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#book">Book the studio</a>
-          <a class="btn btn--secondary" href="#services">See what we make</a>
-        </div>
+  <!-- HERO: full-screen HD frames with a slow push-in; drop an HD <video> into .reel later (muted, playsinline, poster) -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="reel" data-reel>
+      <figure class="frame is-on"><img src="img/hd/aurora-iqaluit-1920.webp" srcset="img/hd/aurora-iqaluit-960.webp 960w, img/hd/aurora-iqaluit-1920.webp 1920w, img/hd/aurora-iqaluit-3840.webp 3840w" sizes="100vw" width="3840" height="2560" alt="Northern lights over the lights of Iqaluit, Nunavut, on a winter night" fetchpriority="high"></figure>
+      <figure class="frame"><img src="img/hd/recording-studio-1920.webp" srcset="img/hd/recording-studio-960.webp 960w, img/hd/recording-studio-1920.webp 1920w, img/hd/recording-studio-3840.webp 3840w" sizes="100vw" width="3840" height="2560" alt="A recording studio control room with monitors and a mixing desk" loading="lazy"></figure>
+      <figure class="frame"><img src="img/hd/camera-filming-1920.webp" srcset="img/hd/camera-filming-960.webp 960w, img/hd/camera-filming-1920.webp 1920w" sizes="100vw" width="1920" height="1440" alt="A cinema camera on a crane arm during a film shoot" loading="lazy"></figure>
+    </div>
+    <div class="hero__shade" aria-hidden="true"></div>
+
+    <div class="viewfinder" aria-hidden="true">
+      <i class="vf vf--tl"></i><i class="vf vf--tr"></i><i class="vf vf--bl"></i><i class="vf vf--br"></i>
+      <span class="vf__rec"><b></b>REC</span>
+      <span class="vf__tc" data-tc>00:00:00:00</span>
+      <span class="vf__spec">UHD 3840 x 2160</span>
+      <span class="vf__loc">Iqaluit, Nunavut</span>
+    </div>
+
+    <div class="wrap hero__content">
+      <h1 id="hero-h" class="hero__title">
+        <span class="line"><span>Recording studio</span></span>
+        <span class="line"><span>and video production</span></span>
+        <span class="line"><span>in Iqaluit</span></span>
+      </h1>
+      <p class="hero__lead fade">Book our soundproof studio and edit suites, or hire our crew to make it for you.</p>
+      <div class="hero__actions fade">
+        <a class="btn btn--accent" href="#book">Book the studio</a>
+        <a class="btn btn--ghost" href="#services">See what we make</a>
       </div>
-      <ul class="index" aria-label="What you can book at ICSL">
-        <li><a href="#book"><span class="index__name">Soundproof studio</span><span class="index__line">Record voice, music and interviews in a sealed, quiet room.</span><span class="index__go">Rent the room</span></a></li>
-        <li><a href="#book"><span class="index__name">Audio booth</span><span class="index__line">Voice-over, narration and podcasts, ready to record.</span><span class="index__go">Rent the booth</span></a></li>
-        <li><a href="#book"><span class="index__name">Edit suites</span><span class="index__line">Cut and finish your picture and sound on our workstations.</span><span class="index__go">Rent a suite</span></a></li>
-        <li><a href="#book"><span class="index__name">Production equipment</span><span class="index__line">Gear for your own shoot, ready when you are.</span><span class="index__go">Rent the gear</span></a></li>
-        <li><a href="#book"><span class="index__name">Video production</span><span class="index__line">We plan, film and deliver the whole video.</span><span class="index__go">Hire us</span></a></li>
-        <li><a href="#book"><span class="index__name">Editing</span><span class="index__line">Send us your footage and get back a finished piece.</span><span class="index__go">Hire us</span></a></li>
+    </div>
+
+    <div class="hero__foot wrap fade">
+      <ol class="reel__index" aria-label="Frames">
+        <li class="is-on"><span>01</span> Iqaluit</li><li><span>02</span> The studio</li><li><span>03</span> On set</li>
+      </ol>
+      <button class="pause" type="button" data-pause aria-pressed="false">Pause motion</button>
+    </div>
+    <div class="letterbox" aria-hidden="true"><i></i><i></i></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-label="What we do">
+    <div class="marquee__track" data-marquee>
+      <span>Soundproof studio</span><span>Audio booth</span><span>Edit suites</span><span>Equipment rental</span><span>Video production</span><span>Editing</span>
+      <span aria-hidden="true">Soundproof studio</span><span aria-hidden="true">Audio booth</span><span aria-hidden="true">Edit suites</span><span aria-hidden="true">Equipment rental</span><span aria-hidden="true">Video production</span><span aria-hidden="true">Editing</span>
+    </div>
+  </div>
+
+  <!-- SERVICES: hover a row and its frame follows the cursor -->
+  <section class="section" id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <h2 id="services-h">Everything a production needs, in one building in Iqaluit</h2>
+        <p>Rent a room and run it yourself, or hand us the whole job. The same gear either way.</p>
+      </div>
+      <ul class="svc" data-svc>
+        <li class="reveal"><a href="#book" data-img="img/hd/live-room-960.webp"><span class="svc__no">01</span><span class="svc__name">Soundproof studio</span><span class="svc__line">Music, voice and interviews in a sealed, quiet room.</span><span class="svc__go">Rent</span></a></li>
+        <li class="reveal"><a href="#book" data-img="img/hd/booth-microphone-960.webp"><span class="svc__no">02</span><span class="svc__name">Audio booth</span><span class="svc__line">Voice-over, narration and podcasts, ready to record.</span><span class="svc__go">Rent</span></a></li>
+        <li class="reveal"><a href="#book" data-img="img/hd/recording-studio-960.webp"><span class="svc__no">03</span><span class="svc__name">Edit suites</span><span class="svc__line">Cut picture and mix sound on our workstations.</span><span class="svc__go">Rent</span></a></li>
+        <li class="reveal"><a href="#book" data-img="img/hd/cinema-lenses-960.webp"><span class="svc__no">04</span><span class="svc__name">Equipment rental</span><span class="svc__line">Production gear for your own shoot.</span><span class="svc__go">Rent</span></a></li>
+        <li class="reveal"><a href="#book" data-img="img/hd/camera-filming-960.webp"><span class="svc__no">05</span><span class="svc__name">Video production</span><span class="svc__line">We plan, film and deliver the whole video.</span><span class="svc__go">Hire us</span></a></li>
+        <li class="reveal"><a href="#book" data-img="img/hd/aurora-iqaluit-960.webp"><span class="svc__no">06</span><span class="svc__name">Editing</span><span class="svc__line">Send your footage, get back a finished piece.</span><span class="svc__go">Hire us</span></a></li>
       </ul>
     </div>
+    <div class="svc__float" aria-hidden="true" data-float><img alt=""></div>
   </section>
 
-  <figure class="bleed" data-slot="studio" data-alt="The ICSL recording studio in Iqaluit">
-    <img src="img/studio-microphone-1920.jpg" width="1920" height="1280" alt="A condenser microphone in a cradle in a recording studio" loading="lazy" style="object-position: 50% 45%">
-  </figure>
-
-  <section class="section" id="questions" aria-label="Questions about ICSL">
-    <div class="container">
-      <article class="qa" id="about">
-        <h2>Who is ICSL?</h2>
-        <div class="qa__answer">
-          <p><strong>Inuit Communications Systems Ltd.</strong> is a production company in Iqaluit, Nunavut. We produce, film and edit videos for clients.</p>
-          <p>We also rent our soundproof studio, audio booth, edit suites and production equipment to anyone who needs them.</p>
-        </div>
-      </article>
-
-      <article class="qa" id="services">
-        <h2>Can I rent the studio for my own project?</h2>
-        <div class="qa__answer">
-          <p>Yes. Run the session yourself, or hand the whole job to us.</p>
-          <div class="switch" data-switch>
-            <div class="seg" role="tablist" aria-label="How you work with ICSL">
-              <button role="tab" id="t-you" aria-selected="true" aria-controls="p-you">You make it</button>
-              <button role="tab" id="t-we" aria-selected="false" aria-controls="p-we" tabindex="-1">We make it</button>
-            </div>
-            <section class="panel" role="tabpanel" id="p-you" aria-labelledby="t-you">
-              <h3 class="visually-hidden">Studio and equipment rental</h3>
-              <ul class="rows">
-                <li><span>Soundproof studio</span><span>A quiet room for music, voice and interviews.</span></li>
-                <li><span>Audio booth</span><span>Clean voice-over, narration and podcast recording.</span></li>
-                <li><span>Edit suites</span><span>Workstations to cut picture and mix sound.</span></li>
-                <li><span>Production equipment</span><span>Gear to take out on your own shoot.</span></li>
-              </ul>
-            </section>
-            <section class="panel" role="tabpanel" id="p-we" aria-labelledby="t-we" hidden>
-              <h3 class="visually-hidden">Video production and editing</h3>
-              <ul class="rows">
-                <li><span>Video production</span><span>We plan and film your video from start to finish.</span></li>
-                <li><span>Video creation</span><span>Promotional, training and event videos made for you.</span></li>
-                <li><span>Editing</span><span>Your footage cut, mixed and finished in our suites.</span></li>
-              </ul>
-            </section>
-          </div>
-        </div>
-      </article>
-
-      <article class="qa">
-        <h2>Who books the studio?</h2>
-        <div class="qa__answer">
-          <p>Anyone who needs a quiet room or a production team in Iqaluit: businesses, organizations, artists and independent producers.</p>
-        </div>
-      </article>
-
-      <article class="qa" id="location">
-        <h2>Where is the studio?</h2>
-        <div class="qa__answer">
-          <p>In <strong>Iqaluit, Nunavut</strong>, Canada. Street address: <span class="fill">to be added</span>.</p>
-        </div>
-      </article>
-
-      <article class="qa">
-        <h2>How much does it cost to book?</h2>
-        <div class="qa__answer">
-          <p>Rates depend on the room or equipment and how long you need it. Send a booking request with your dates and we reply with a quote.</p>
-          <p><a class="link" href="#book">Request a quote</a></p>
-        </div>
-      </article>
+  <!-- STUDIO: the picture holds while the rooms scroll past -->
+  <section class="section studio" id="studio" aria-labelledby="studio-h">
+    <div class="wrap studio__grid">
+      <div class="studio__media" aria-hidden="true">
+        <figure class="studio__frame is-on" data-room="0"><img src="img/hd/live-room-1920.webp" srcset="img/hd/live-room-960.webp 960w, img/hd/live-room-1920.webp 1920w, img/hd/live-room-3840.webp 3840w" sizes="(min-width: 64rem) 55vw, 100vw" width="3840" height="2560" alt="" loading="lazy"></figure>
+        <figure class="studio__frame" data-room="1"><img src="img/hd/booth-microphone-1920.webp" srcset="img/hd/booth-microphone-960.webp 960w, img/hd/booth-microphone-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="2880" alt="" loading="lazy"></figure>
+        <figure class="studio__frame" data-room="2"><img src="img/hd/recording-studio-1920.webp" srcset="img/hd/recording-studio-960.webp 960w, img/hd/recording-studio-1920.webp 1920w, img/hd/recording-studio-3840.webp 3840w" sizes="(min-width: 64rem) 55vw, 100vw" width="3840" height="2560" alt="" loading="lazy"></figure>
+        <figure class="studio__frame" data-room="3"><img src="img/hd/cinema-lenses-1920.webp" srcset="img/hd/cinema-lenses-960.webp 960w, img/hd/cinema-lenses-1920.webp 1920w" sizes="(min-width: 64rem) 55vw, 100vw" width="1920" height="1280" alt="" loading="lazy"></figure>
+        <span class="studio__count"><b data-room-no>01</b> / 04</span>
+      </div>
+      <div class="studio__rooms">
+        <h2 id="studio-h" class="reveal">The studio</h2>
+        <article class="room" data-room-step="0"><h3>Soundproof studio</h3><p>A sealed room for music, voice and interviews, so the only thing on the track is what you meant to record.</p><img class="room__img" src="img/hd/live-room-960.webp" width="960" height="640" alt="A live recording room with a drum kit and wooden walls" loading="lazy"></article>
+        <article class="room" data-room-step="1"><h3>Audio booth</h3><p>Built for voice: narration, voice-over, radio spots and podcasts, with clean sound from the first take.</p><img class="room__img" src="img/hd/booth-microphone-960.webp" width="960" height="1440" alt="A pencil microphone on a boom in a recording booth" loading="lazy"></article>
+        <article class="room" data-room-step="2"><h3>Edit suites</h3><p>Workstations to cut picture, grade, and mix sound. Rent a suite by the session, or let our editors finish it.</p><img class="room__img" src="img/hd/recording-studio-960.webp" width="960" height="640" alt="An edit and mix room with monitors and a desk" loading="lazy"></article>
+        <article class="room" data-room-step="3"><h3>Production equipment</h3><p>Gear to take out on your own shoot, ready when you are. Ask for what you need when you book.</p><img class="room__img" src="img/hd/cinema-lenses-960.webp" width="960" height="640" alt="A cine camera with lenses on a table" loading="lazy"></article>
+      </div>
     </div>
   </section>
 
-  <section class="section band" id="book" aria-labelledby="book-h">
-    <div class="container close">
-      <div>
-        <h2 id="book-h">Book the studio</h2>
-        <p class="lead" style="margin-top: var(--space-md); color: var(--color-ink-2)">Tell us what you need and when. We reply with availability and a quote.</p>
-        <form class="form" data-endpoint="" novalidate>
-          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-          <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-          <div class="field"><label for="f-need">What you want to book</label>
-            <select id="f-need" name="need">
-              <option>Soundproof studio</option><option>Audio booth</option><option>Edit suite</option><option>Production equipment</option><option>Video production</option><option>Editing</option>
-            </select></div>
-          <div class="field"><label for="f-dates">Dates you have in mind</label><input id="f-dates" name="dates" type="text"></div>
-          <div class="field"><label for="f-msg">About your project</label><textarea id="f-msg" name="message"></textarea></div>
-          <div><button class="btn btn--primary" type="submit">Send booking request</button></div>
-          <p class="form__help" id="form-help" aria-live="polite"></p>
-        </form>
+  <!-- TWO WAYS TO WORK -->
+  <section class="section" aria-labelledby="ways-h">
+    <div class="wrap">
+      <div class="head reveal"><h2 id="ways-h">Two ways to work with us</h2></div>
+      <div class="ways">
+        <a class="way reveal-clip" href="#book">
+          <img src="img/hd/booth-microphone-960.webp" srcset="img/hd/booth-microphone-960.webp 960w, img/hd/booth-microphone-1920.webp 1920w" sizes="(min-width: 64rem) 50vw, 100vw" width="960" height="1440" alt="A microphone ready in the audio booth" loading="lazy">
+          <div class="way__text"><h3>You make it</h3><p>Rent the studio, the booth, an edit suite or the gear, and run the session your way.</p><span class="way__go">Rent a room</span></div>
+        </a>
+        <a class="way reveal-clip" href="#book" style="--d:120ms">
+          <img src="img/hd/camera-filming-960.webp" srcset="img/hd/camera-filming-960.webp 960w, img/hd/camera-filming-1920.webp 1920w" sizes="(min-width: 64rem) 50vw, 100vw" width="960" height="720" alt="A camera crane filming on location" loading="lazy">
+          <div class="way__text"><h3>We make it</h3><p>Our crew plans, films and edits your video, from the first idea to the final file.</p><span class="way__go">Hire the crew</span></div>
+        </a>
       </div>
-      <figure class="close__photo" data-slot="console" data-alt="Mixing a session at ICSL">
-        <img src="img/mixing-console-1280.jpg" width="1280" height="958" alt="A hand moving faders on a studio mixing console" loading="lazy" style="object-position: 45% 35%">
-      </figure>
+    </div>
+  </section>
+
+  <!-- IQALUIT -->
+  <section class="iqaluit" id="iqaluit" aria-labelledby="iq-h">
+    <figure class="iqaluit__bg" data-parallax><img src="img/hd/iqaluit-aerial-1920.webp" srcset="img/hd/iqaluit-aerial-960.webp 960w, img/hd/iqaluit-aerial-1920.webp 1920w, img/hd/iqaluit-aerial-3840.webp 3840w" sizes="100vw" width="3840" height="2159" alt="Aerial view of Iqaluit and Frobisher Bay in winter" loading="lazy"></figure>
+    <div class="wrap iqaluit__text">
+      <p class="iqaluit__coords">63.7467° N, 68.5170° W</p>
+      <h2 id="iq-h" class="reveal">Made in Iqaluit, Nunavut</h2>
+      <p class="reveal">A full production studio in Nunavut's capital, so you can record, film and edit here instead of flying the work south.</p>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="section" id="questions" aria-labelledby="faq-h">
+    <div class="wrap faq">
+      <div class="faq__head reveal"><h2 id="faq-h">Questions</h2><p>Anything else, ask when you book.</p></div>
+      <div class="faq__list">
+        <details class="qa" open><summary><h3>Who is ICSL?</h3><i aria-hidden="true"></i></summary><div class="qa__body"><div><p><strong>Inuit Communications Systems Ltd.</strong> is a production company in Iqaluit, Nunavut. We produce, film and edit videos for clients, and rent our soundproof studio, audio booth, edit suites and production equipment to anyone who needs them.</p></div></div></details>
+        <details class="qa"><summary><h3>Can I rent the studio for my own project?</h3><i aria-hidden="true"></i></summary><div class="qa__body"><div><p>Yes. Rent the soundproof studio, the audio booth, an edit suite or production equipment and run the session yourself, or hire us to produce and edit the video for you.</p></div></div></details>
+        <details class="qa"><summary><h3>Who books the studio?</h3><i aria-hidden="true"></i></summary><div class="qa__body"><div><p>Anyone who needs a quiet room or a production team in Iqaluit: businesses, organizations, artists and independent producers.</p></div></div></details>
+        <details class="qa"><summary><h3>Where is the studio?</h3><i aria-hidden="true"></i></summary><div class="qa__body"><div><p>In Iqaluit, Nunavut, Canada. Street address: <span class="fill">to be added</span>.</p></div></div></details>
+        <details class="qa"><summary><h3>How much does it cost to book?</h3><i aria-hidden="true"></i></summary><div class="qa__body"><div><p>Rates depend on the room or equipment and how long you need it. Send a booking request with your dates and we reply with a quote.</p></div></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="section book" id="book" aria-labelledby="book-h">
+    <div class="wrap book__grid">
+      <div class="book__intro reveal">
+        <h2 id="book-h">Book the studio</h2>
+        <p>Tell us what you need and when. We reply with availability and a quote.</p>
+        <figure class="book__img"><img src="img/hd/recording-studio-960.webp" srcset="img/hd/recording-studio-960.webp 960w, img/hd/recording-studio-1920.webp 1920w" sizes="(min-width: 64rem) 40vw, 100vw" width="960" height="640" alt="The control room, lit and ready for a session" loading="lazy"></figure>
+      </div>
+      <form class="form reveal" data-endpoint="" novalidate>
+        <div class="field"><input id="f-name" name="name" type="text" autocomplete="name" placeholder=" " required><label for="f-name">Your name</label></div>
+        <div class="field"><input id="f-email" name="email" type="email" autocomplete="email" placeholder=" " required><label for="f-email">Email address</label></div>
+        <fieldset class="chips"><legend>What you want to book</legend>
+          <label><input type="checkbox" name="need" value="studio" checked><span>Soundproof studio</span></label>
+          <label><input type="checkbox" name="need" value="booth"><span>Audio booth</span></label>
+          <label><input type="checkbox" name="need" value="edit"><span>Edit suite</span></label>
+          <label><input type="checkbox" name="need" value="gear"><span>Equipment</span></label>
+          <label><input type="checkbox" name="need" value="production"><span>Video production</span></label>
+          <label><input type="checkbox" name="need" value="editing"><span>Editing</span></label>
+        </fieldset>
+        <div class="field"><input id="f-dates" name="dates" type="text" placeholder=" "><label for="f-dates">Dates you have in mind</label></div>
+        <div class="field"><textarea id="f-msg" name="message" rows="3" placeholder=" "></textarea><label for="f-msg">About your project</label></div>
+        <button class="btn btn--accent btn--wide" type="submit">Send booking request</button>
+        <p class="form__help" id="form-help" aria-live="polite"></p>
+      </form>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="container">
-    <p class="footer__name">Inuit Communications Systems Ltd.</p>
-    <p class="footer__line">Studio rental, video production and editing in Iqaluit, Nunavut.</p>
-    <div class="footer__meta">
+  <div class="wrap">
+    <p class="footer__word" aria-hidden="true">ICSL</p>
+    <div class="footer__row">
+      <div><p class="footer__name">Inuit Communications Systems Ltd.</p><p>Studio rental, video production and editing in Iqaluit, Nunavut.</p></div>
+      <nav aria-label="Footer"><a href="#services">Services</a><a href="#studio">The studio</a><a href="#questions">Questions</a><a href="#book">Book the studio</a></nav>
+    </div>
+    <div class="footer__legal">
       <span>&copy; 2026 Inuit Communications Systems Ltd.</span>
-      <span>Photographs: <a href="https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg">Will Fisher</a> (CC BY-SA 2.0), <a href="https://commons.wikimedia.org/wiki/File:Larry_Crane_mixing_on_Rupert_Neve_Designs_5088_console,_Jackpot!_Recording_Studio_(Portland,_Oregon).jpg">Vacant Fever</a> (CC BY-SA 2.0), Wikimedia Commons</span>
+      <span>Photographs via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Night_sky_over_Iqaluit_on_New_Years,_2017.jpg">Iqaluit aurora</a>, <a href="https://commons.wikimedia.org/wiki/File:Aerial_view_of_Iqaluit,_Nunavut_(Quintin_Soloviev).jpg">Iqaluit aerial (Quintin Soloviev)</a>, <a href="https://commons.wikimedia.org/wiki/File:Diversity_Sounds_recording_studio_in_Ratingen,_Germany.jpg">control room</a>, <a href="https://commons.wikimedia.org/wiki/File:Drum_set_in_a_music_studio_with_wooden_walls.jpg">live room</a>, <a href="https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg">microphone</a>, <a href="https://commons.wikimedia.org/wiki/File:Five_D-mount_Cinema_Camera_Lenses_02.jpg">cine camera</a>, <a href="https://commons.wikimedia.org/wiki/File:Camera_at_Iris_2_filming.JPG">camera crane</a> (CC BY and CC BY-SA, see each file)</span>
     </div>
   </div>
 </footer>
 
-<script>
-// switcher: arrow keys and click; without script both panels show
-document.querySelectorAll('[data-switch]').forEach((sw) => {
-  const tabs = [...sw.querySelectorAll('[role="tab"]')];
-  const pick = (t) => tabs.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
-  tabs.forEach((t, i) => { t.addEventListener('click', () => pick(t)); t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; pick(n); n.focus(); } }); });
-});
-// booking form: posts nowhere until an endpoint is set
-document.querySelectorAll('form[data-endpoint]').forEach((form) => {
-  const help = form.querySelector('[aria-live]');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const bad = [...form.querySelectorAll('[required]')].find((f) => !f.checkValidity());
-    form.querySelectorAll('[aria-invalid]').forEach((f) => f.removeAttribute('aria-invalid'));
-    if (bad) { bad.setAttribute('aria-invalid', 'true'); bad.setAttribute('aria-describedby', help.id); help.textContent = bad.type === 'email' ? 'That email looks incomplete. Write it as name@example.com.' : 'Please fill in ' + form.querySelector('label[for="' + bad.id + '"]').textContent.toLowerCase() + '.'; bad.focus(); return; }
-    if (!form.dataset.endpoint) { help.textContent = 'Nothing was sent: this form is not connected yet.'; return; }
-    fetch(form.dataset.endpoint, { method: 'POST', body: new FormData(form) })
-      .then((r) => { help.textContent = r.ok ? 'Thanks. Your booking request is in.' : 'That did not go through. Try again in a minute.'; })
-      .catch(() => { help.textContent = 'That did not go through. Try again in a minute.'; });
-  });
-});
-</script>
-<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+<script src="site.js" defer></script>
 </body>
 </html>
