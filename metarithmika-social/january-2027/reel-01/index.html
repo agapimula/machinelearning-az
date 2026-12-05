@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Metarithmika Reel 01: 3 CRA dates this winter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1218; --navy: #111a22; --card: #19232c; --ink: #f7f6f2; --mute: #b9bdc2; --dim: #7f868d;
+    --gold: #d9b86f; --gold-2: #efd397; --stroke: rgba(239, 211, 151, 0.28);
+    --grad: linear-gradient(100deg, #f6e2b3 0%, #d9b86f 55%, #b8923f 100%);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+  body { font-family: Inter, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  /* background: deep navy, two slow gold glows, a dot grid */
+  .orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.32; }
+  .orb.a { width: 900px; height: 900px; left: -300px; top: -200px; background: #b8923f; }
+  .orb.b { width: 800px; height: 800px; right: -320px; bottom: -180px; background: #2b4a63; opacity: 0.55; }
+  #grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(239, 211, 151, 0.16) 1.5px, transparent 1.5px); background-size: 44px 44px;
+    -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse at 50% 45%, #000 20%, transparent 75%); }
+  #vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0, 0, 0, 0.55) 100%); }
+
+  /* header: logo and name, stays the whole video */
+  #brand { position: absolute; top: 96px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 22px; }
+  #brand img { width: 84px; height: 84px; border-radius: 50%; }
+  #brand b { display: block; font: 700 30px/1 Inter; letter-spacing: 0.22em; color: var(--gold-2); }
+  #brand small { display: block; margin-top: 8px; font: 500 17px/1 Inter; letter-spacing: 0.2em; color: var(--mute); }
+
+  .scene { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 96px; }
+  .kicker { font: 500 30px/1 "JetBrains Mono", monospace; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 40px; display: flex; align-items: center; gap: 18px; }
+  .kicker i { display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--grad); color: var(--navy); font-style: normal; font-weight: 700; font-size: 26px; }
+  .h1 { font: 800 104px/1.02 Inter; letter-spacing: -0.035em; }
+  .h1 em { font-family: "Playfair Display", serif; font-style: italic; font-weight: 600; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 6px; }
+  .line { display: block; overflow: hidden; }
+  .line > span { display: inline-block; }
+  .sub { margin-top: 44px; font: 500 40px/1.35 Inter; color: var(--mute); max-width: 860px; }
+
+  /* date card: glass panel with a calendar tile */
+  .card { position: relative; border-radius: 36px; padding: 64px 60px; background: linear-gradient(180deg, rgba(37, 50, 62, 0.94), rgba(22, 31, 40, 0.94));
+    border: 1.5px solid var(--stroke); box-shadow: 0 50px 120px -40px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+  .tile { display: inline-flex; flex-direction: column; align-items: center; width: 250px; border-radius: 28px; overflow: hidden; background: var(--ink); color: var(--navy); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.7); }
+  .tile .m { width: 100%; padding: 16px 0; background: var(--grad); text-align: center; font: 800 34px/1 Inter; letter-spacing: 0.16em; }
+  .tile .d { padding: 18px 0 26px; font: 800 140px/1 Inter; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+  .tile .d.small { font-size: 50px; line-height: 1.05; padding: 40px 18px 46px; letter-spacing: -0.02em; text-align: center; }
+  .what { margin-top: 48px; font: 800 66px/1.08 Inter; letter-spacing: -0.03em; }
+  .detail { margin-top: 22px; font: 500 36px/1.35 Inter; color: var(--mute); }
+  .bar { margin-top: 44px; height: 6px; border-radius: 6px; background: rgba(239, 211, 151, 0.16); overflow: hidden; }
+  .bar > span { display: block; height: 100%; width: 100%; background: var(--grad); transform-origin: left; }
+
+  /* outro */
+  .cta { margin-top: 56px; display: inline-flex; align-items: center; gap: 16px; padding: 30px 46px; border-radius: 999px; background: var(--grad); color: var(--navy); font: 800 42px/1 Inter; align-self: flex-start; }
+  .save { position: absolute; bottom: 230px; left: 96px; right: 96px; display: flex; align-items: center; gap: 20px; font: 600 34px/1.2 Inter; color: var(--gold-2); }
+  .save svg { width: 54px; height: 54px; flex: none; }
+  .url { margin-top: 30px; font: 500 34px/1 "JetBrains Mono", monospace; color: var(--mute); }
+  #flash { position: absolute; inset: 0; background: #fff6e0; opacity: 0; pointer-events: none; }
+  #fade { position: absolute; inset: 0; background: var(--bg); opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="orb a" id="orbA"></div><div class="orb b" id="orbB"></div>
+  <div id="grid"></div><div id="vignette"></div>
+
+  <div id="brand"><img src="logo.png" alt=""><span><b>METARITHMIKA</b><small>YOUR ACCOUNTING DEPARTMENT</small></span></div>
+
+  <!-- 1. hook -->
+  <section class="scene" id="s1">
+    <p class="kicker">Ontario · winter 2027</p>
+    <h1 class="h1"><span class="line"><span>3 CRA dates</span></span><span class="line"><span>every business</span></span><span class="line"><span>owner needs</span></span><span class="line"><span><em>this winter</em></span></span></h1>
+    <p class="sub">Save this. Your future self will thank you.</p>
+  </section>
+
+  <!-- 2. Jan 15 -->
+  <section class="scene" id="s2">
+    <div class="card">
+      <p class="kicker"><i>1</i>Payroll</p>
+      <div class="tile"><span class="m">JAN</span><span class="d" data-count="15">15</span></div>
+      <p class="what">Payroll remittance for December</p>
+      <p class="detail">Source deductions: CPP, EI and income tax, for regular remitters.</p>
+      <div class="bar"><span></span></div>
+    </div>
+  </section>
+
+  <!-- 3. Jan 31 -->
+  <section class="scene" id="s3">
+    <div class="card">
+      <p class="kicker"><i>2</i>GST/HST</p>
+      <div class="tile"><span class="m">JAN</span><span class="d" data-count="31">31</span></div>
+      <p class="what">Quarterly GST/HST return and payment</p>
+      <p class="detail">For quarterly filers, covering October to December.</p>
+      <div class="bar"><span></span></div>
+    </div>
+  </section>
+
+  <!-- 4. end of February -->
+  <section class="scene" id="s4">
+    <div class="card">
+      <p class="kicker"><i>3</i>Year-end slips</p>
+      <div class="tile"><span class="m">FEB</span><span class="d small">End of month</span></div>
+      <p class="what">T4 slips to your employees and the CRA</p>
+      <p class="detail">Plus the T4 Summary, filed by the last day of February.</p>
+      <div class="bar"><span></span></div>
+    </div>
+  </section>
+
+  <!-- 5. outro -->
+  <section class="scene" id="s5">
+    <h2 class="h1"><span class="line"><span>Late filing can</span></span><span class="line"><span>mean penalties.</span></span><span class="line"><span><em>We track every</em></span></span><span class="line"><span><em>date for you.</em></span></span></h2>
+    <span class="cta">Book a free clarity call</span>
+    <p class="url">metarithmika.ca</p>
+    <p class="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>Save this post for your deadline list</p>
+  </section>
+
+  <div id="flash"></div><div id="fade"></div>
+</div>
+
+<script src="../../node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+/* deterministic timeline: the renderer calls window.seek(t) for every frame */
+window.TIMING = { fps: 30, duration: 15 };
+const T = window.TIMING;
+const tl = gsap.timeline({ paused: true, defaults: { ease: 'power3.out' } });
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+
+gsap.set('.scene', { autoAlpha: 0 });
+gsap.set('#brand', { autoAlpha: 0, y: -20 });
+
+// background drift for the whole video
+tl.to('#orbA', { x: 180, y: 140, duration: T.duration, ease: 'sine.inOut' }, 0)
+  .to('#orbB', { x: -160, y: -120, duration: T.duration, ease: 'sine.inOut' }, 0)
+  .to('#brand', { autoAlpha: 1, y: 0, duration: 0.8 }, 0.1);
+
+// 1. hook: lines rise out of their masks
+tl.set('#s1', { autoAlpha: 1 }, 0)
+  .from('#s1 .kicker', { autoAlpha: 0, y: 20, duration: 0.6 }, 0.2)
+  .from('#s1 .line > span', { yPercent: 110, duration: 0.8, stagger: 0.12, ease: 'expo.out' }, 0.35)
+  .from('#s1 .sub', { autoAlpha: 0, y: 24, duration: 0.6 }, 1.2)
+  .to('#s1', { autoAlpha: 0, scale: 0.95, duration: 0.25, ease: 'power2.in' }, 2.75);
+
+// a date card: in, count the day, fill the bar, out
+function dateScene(id, t0, transition) {
+  const s = `#${id}`;
+  tl.set(s, { autoAlpha: 1 }, t0)
+    .to('#flash', { opacity: 0.18, duration: 0.07 }, t0).to('#flash', { opacity: 0, duration: 0.3 }, t0 + 0.07);
+  if (transition === 'up') tl.from(`${s} .card`, { y: 260, autoAlpha: 0, duration: 0.6 }, t0);
+  if (transition === 'zoom') tl.from(`${s} .card`, { scale: 1.25, autoAlpha: 0, duration: 0.7, ease: 'expo.out' }, t0);
+  if (transition === 'flip') tl.from(`${s} .card`, { rotationY: -70, transformPerspective: 2200, autoAlpha: 0, duration: 0.7 }, t0);
+  tl.from(`${s} .tile`, { scale: 0.6, rotation: -6, autoAlpha: 0, duration: 0.6, ease: 'back.out(1.7)' }, t0 + 0.2);
+  const d = $(`${s} [data-count]`);
+  if (d) { const o = { v: 1 }; const to = +d.dataset.count; tl.to(o, { v: to, duration: 0.8, ease: 'power2.out', onUpdate: () => { d.textContent = Math.round(o.v); } }, t0 + 0.3); }
+  tl.from(`${s} .what`, { autoAlpha: 0, y: 30, duration: 0.5 }, t0 + 0.55)
+    .from(`${s} .detail`, { autoAlpha: 0, y: 24, duration: 0.5 }, t0 + 0.8)
+    .from(`${s} .bar > span`, { scaleX: 0, duration: 1.6, ease: 'power1.inOut' }, t0 + 0.9)
+    .to(s, { autoAlpha: 0, scale: 0.95, duration: 0.22, ease: 'power2.in' }, t0 + 2.8);
+}
+dateScene('s2', 3.0, 'up');
+dateScene('s3', 6.05, 'zoom');
+dateScene('s4', 9.1, 'flip');
+
+// 5. outro
+tl.set('#s5', { autoAlpha: 1 }, 12.15)
+  .to('#flash', { opacity: 0.22, duration: 0.07 }, 12.15).to('#flash', { opacity: 0, duration: 0.35 }, 12.22)
+  .from('#s5 .line > span', { yPercent: 110, duration: 0.7, stagger: 0.1, ease: 'expo.out' }, 12.2)
+  .from('#s5 .cta', { autoAlpha: 0, y: 30, scale: 0.9, duration: 0.6, ease: 'back.out(1.6)' }, 13.0)
+  .from('#s5 .url', { autoAlpha: 0, duration: 0.5 }, 13.3)
+  .from('#s5 .save', { autoAlpha: 0, x: -30, duration: 0.6 }, 13.5)
+  .to('#s5 .cta', { scale: 1.04, duration: 0.35, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 14.0);
+
+tl.set({}, {}, T.duration);
+window.seek = (t) => { tl.seek(Math.min(t, T.duration), false); };
+window.seek(0);
+</script>
+</body>
+</html>
