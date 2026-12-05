@@ -1,0 +1,7 @@
+{ "slug": "metarithmika-carousel-08-gst-hst", "lang": "en", "slides": [
+  { "type": "cover", "kicker": "Quarterly filers", "title": "GST/HST due *31 January*? Do this 3-step check today", "sub": "For the October to December quarter." },
+  { "type": "item", "num": "1", "title": "Reconcile your accounts", "body": "Match your bank and card statements for October to December." },
+  { "type": "item", "num": "2", "title": "Match sales to tax collected", "body": "Check that the GST/HST on your invoices matches your sales." },
+  { "type": "item", "num": "3", "title": "Check your input tax credits", "body": "Make sure every credit you claim has a receipt behind it." },
+  { "type": "end", "title": "Behind on your *books*?", "sub": "We catch up your books and file your GST/HST for you.", "cta": "Book a free clarity call", "foot": "Link in bio" }
+]}

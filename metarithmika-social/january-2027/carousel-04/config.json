@@ -1,0 +1,13 @@
+{ "slug": "metarithmika-carousel-04-year-end", "lang": "en", "slides": [
+  { "type": "cover", "kicker": "Year-end checklist", "title": "Before your accountant closes your year, *gather these*", "sub": "Save this. Year-end is easier when nothing is missing." },
+  { "type": "pair", "items": [
+    { "num": "1", "title": "Bank and credit card statements", "body": "Every account, for the full year." },
+    { "num": "2", "title": "Receipts and invoices", "body": "What you spent, and what you billed." } ] },
+  { "type": "pair", "items": [
+    { "num": "3", "title": "Payroll records and T4 information", "body": "Pay runs, deductions and remittances." },
+    { "num": "4", "title": "Loan statements", "body": "Balances and interest for the year." } ] },
+  { "type": "pair", "items": [
+    { "num": "5", "title": "Assets bought or sold", "body": "Equipment, vehicles and their dates and amounts." },
+    { "num": "6", "title": "GST/HST filings", "body": "Every return you filed during the year." } ] },
+  { "type": "end", "title": "Get our free *Year-End Checklist*", "sub": "No sign-up needed. Or let us prepare everything for your accountant.", "cta": "Book a free clarity call", "foot": "Checklist and booking: link in bio" }
+]}

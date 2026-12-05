@@ -1,0 +1,44 @@
+/* Metarithmika reel template: 1080 x 1920, navy and gold, glass cards */
+:root {
+  --bg: #0b1218; --navy: #111a22; --ink: #f7f6f2; --mute: #b9bdc2;
+  --gold: #d9b86f; --gold-2: #efd397; --stroke: rgba(239, 211, 151, 0.28);
+  --grad: linear-gradient(100deg, #f6e2b3 0%, #d9b86f 55%, #b8923f 100%);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--bg); }
+body { font-family: Inter, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+.orb { position: absolute; border-radius: 50%; filter: blur(120px); opacity: 0.32; }
+.orb.a { width: 900px; height: 900px; left: -300px; top: -200px; background: #b8923f; }
+.orb.b { width: 800px; height: 800px; right: -320px; bottom: -180px; background: #2b4a63; opacity: 0.55; }
+#grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(239, 211, 151, 0.16) 1.5px, transparent 1.5px); background-size: 44px 44px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, #000 20%, transparent 75%); mask-image: radial-gradient(ellipse at 50% 45%, #000 20%, transparent 75%); }
+#vignette { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, transparent 45%, rgba(0, 0, 0, 0.55) 100%); }
+#brand { position: absolute; top: 96px; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 22px; }
+#brand img { width: 84px; height: 84px; border-radius: 50%; }
+#brand b { display: block; font: 700 30px/1 Inter; letter-spacing: 0.22em; color: var(--gold-2); }
+#brand small { display: block; margin-top: 8px; font: 500 17px/1 Inter; letter-spacing: 0.2em; color: var(--mute); }
+.scene { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 96px; }
+.kicker { font: 500 30px/1 "JetBrains Mono", monospace; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 40px; display: flex; align-items: center; gap: 18px; }
+.kicker i { display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--grad); color: var(--navy); font-style: normal; font-weight: 700; font-size: 26px; }
+.h1 { font: 800 104px/1.02 Inter; letter-spacing: -0.035em; }
+.h1 em { font-family: "Playfair Display", serif; font-style: italic; font-weight: 600; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 6px; }
+.line { display: block; overflow: hidden; }
+.line > span { display: inline-block; }
+.sub { margin-top: 44px; font: 500 40px/1.35 Inter; color: var(--mute); max-width: 860px; }
+.card { position: relative; border-radius: 36px; padding: 64px 60px; background: linear-gradient(180deg, rgba(37, 50, 62, 0.94), rgba(22, 31, 40, 0.94));
+  border: 1.5px solid var(--stroke); box-shadow: 0 50px 120px -40px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08); }
+.tile { display: inline-flex; flex-direction: column; align-items: center; min-width: 250px; border-radius: 28px; overflow: hidden; background: var(--ink); color: var(--navy); box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.7); }
+.tile .m { width: 100%; padding: 16px 28px; background: var(--grad); text-align: center; font: 800 34px/1 Inter; letter-spacing: 0.16em; }
+.tile .d { padding: 18px 34px 26px; font: 800 140px/1 Inter; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; text-align: center; }
+.tile .d.mid { font-size: 104px; padding: 30px 34px 34px; }
+.tile .d.small { font-size: 50px; line-height: 1.05; padding: 40px 28px 46px; letter-spacing: -0.02em; }
+.what { margin-top: 48px; font: 800 66px/1.08 Inter; letter-spacing: -0.03em; }
+.detail { margin-top: 22px; font: 500 36px/1.35 Inter; color: var(--mute); }
+.bar { margin-top: 44px; height: 6px; border-radius: 6px; background: rgba(239, 211, 151, 0.16); overflow: hidden; }
+.bar > span { display: block; height: 100%; width: 100%; background: var(--grad); transform-origin: left; }
+.cta { margin-top: 56px; display: inline-flex; align-items: center; gap: 16px; padding: 30px 46px; border-radius: 999px; background: var(--grad); color: var(--navy); font: 800 42px/1 Inter; align-self: flex-start; }
+.save { position: absolute; bottom: 230px; left: 96px; right: 96px; display: flex; align-items: center; gap: 20px; font: 600 34px/1.2 Inter; color: var(--gold-2); }
+.save svg { width: 54px; height: 54px; flex: none; }
+.url { margin-top: 30px; font: 500 34px/1 "JetBrains Mono", monospace; color: var(--mute); }
+#flash { position: absolute; inset: 0; background: #fff6e0; opacity: 0; pointer-events: none; }

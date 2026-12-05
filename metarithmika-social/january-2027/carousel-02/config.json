@@ -1,0 +1,9 @@
+{ "slug": "metarithmika-carousel-02-signs", "lang": "en", "slides": [
+  { "type": "cover", "kicker": "Ottawa small business", "title": "5 signs it's time to hire a *bookkeeper*", "sub": "Two or more? Your books are costing you evenings." },
+  { "type": "item", "num": "1", "title": "You do the books at night", "body": "After a full day of running the business, the receipts are still waiting." },
+  { "type": "item", "num": "2", "title": "Receipts pile up in a drawer", "body": "Paper and email receipts with no system, and no time to sort them." },
+  { "type": "item", "num": "3", "title": "GST/HST filing is always last-minute", "body": "Every deadline turns into a scramble and a late night." },
+  { "type": "item", "num": "4", "title": "Your accountant keeps asking for more", "body": "Missing statements and questions you cannot answer quickly." },
+  { "type": "item", "num": "5", "title": "You're not sure your numbers are right", "body": "Decisions on hiring, pricing or cash feel like guesswork." },
+  { "type": "end", "title": "Sound *familiar*?", "sub": "We keep your books current every month, from $250/month.", "cta": "Book a free clarity call", "foot": "Link in bio" }
+]}

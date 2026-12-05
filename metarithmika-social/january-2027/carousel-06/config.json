@@ -1,0 +1,8 @@
+{ "slug": "metarithmika-carousel-06-espanol", "lang": "es", "slides": [
+  { "type": "cover", "kicker": "Ottawa y Ontario", "title": "Contabilidad en *español*, en Ottawa", "sub": "Le atendemos en español, inglés y griego.", "swipe": "Deslice" },
+  { "type": "item", "num": "1", "title": "Teneduría de libros mensual", "body": "Conciliaciones bancarias y estados financieros cada mes." },
+  { "type": "item", "num": "2", "title": "Nómina y remesas a la CRA", "body": "Pagos a tiempo, formularios T4 y registros de empleo (ROE)." },
+  { "type": "item", "num": "3", "title": "Declaraciones de GST/HST", "body": "Preparadas y presentadas a tiempo, sin sorpresas." },
+  { "type": "item", "num": "4", "title": "Planes desde $250 al mes", "body": "Sin contratos a largo plazo." },
+  { "type": "end", "title": "Hablemos de su *negocio*", "sub": "Una llamada gratuita de 20 minutos, sin compromiso.", "cta": "Reserve su llamada", "foot": "Enlace en la biografía" }
+]}

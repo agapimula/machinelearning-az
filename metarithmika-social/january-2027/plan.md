@@ -9,12 +9,12 @@ Every post ends on one action: book the free 20-minute clarity call (link in bio
 
 | # | Date | Format | Topic |
 |---|------|--------|-------|
-| 1 | Tue 5 Jan | Reel, 15 s (built, for approval) | 3 CRA dates every Ontario business owner needs this winter |
-| 2 | Thu 7 Jan | Carousel, 6 slides | 5 signs it's time to hire a bookkeeper |
-| 3 | Tue 12 Jan | Reel, 12 s | Plans from $250/month, counted up |
-| 4 | Thu 14 Jan | Carousel, 7 slides | Year-end checklist: what to gather before your accountant closes the year |
-| 5 | Tue 19 Jan | Reel, 12 s | Our three guarantees, in plain words |
-| 6 | Thu 21 Jan | Carousel, 5 slides, in Spanish | Contabilidad en español en Ottawa |
+| 1 | Tue 5 Jan | Reel, 15 s | 3 CRA dates every Ontario business owner needs this winter |
+| 2 | Thu 7 Jan | Carousel, 7 slides | 5 signs it's time to hire a bookkeeper |
+| 3 | Tue 12 Jan | Reel, 15 s | Plans from $250/month, counted up |
+| 4 | Thu 14 Jan | Carousel, 5 slides | Year-end checklist: what to gather before your accountant closes the year |
+| 5 | Tue 19 Jan | Reel, 15 s | Our three guarantees, in plain words |
+| 6 | Thu 21 Jan | Carousel, 6 slides, in Spanish | Contabilidad en español en Ottawa |
 | 7 | Tue 26 Jan | Reel, 15 s | Non-profits: grant tracking and 20% off your first 3 months |
 | 8 | Thu 28 Jan | Carousel, 5 slides | Quarterly GST/HST is due 31 January: a 3-step check |
 
