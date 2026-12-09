@@ -5,3 +5,6 @@ promo-ad/raw.mp4
 promo-ad/capture/
 promo-ad/.hyperframes/
 promo-ad/renders/
+youtube-shorts/*/raw.mp4
+youtube-shorts/*/seg/
+youtube-shorts/*/.hyperframes/

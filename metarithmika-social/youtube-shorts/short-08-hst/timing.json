@@ -1,0 +1,83 @@
+{
+ "total": 39.065,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "One of the most common calls we get starts with:",
+   "start": 0.28,
+   "end": 2.563
+  },
+  {
+   "i": 2,
+   "text": "\"I didn't know I had to register for HST.\"",
+   "start": 2.609,
+   "end": 5.011
+  },
+  {
+   "i": 3,
+   "text": "Here's the rule.",
+   "start": 5.432,
+   "end": 6.375
+  },
+  {
+   "i": 4,
+   "text": "Once your sales go over thirty thousand dollars in four consecutive quarters, you have to register for GST/HST.",
+   "start": 6.515,
+   "end": 13.279
+  },
+  {
+   "i": 5,
+   "text": "One business crossed that line a full year before they noticed.",
+   "start": 13.746,
+   "end": 16.679
+  },
+  {
+   "i": 6,
+   "text": "So they owed HST on a year of sales they never charged their customers for.",
+   "start": 16.819,
+   "end": 20.775
+  },
+  {
+   "i": 7,
+   "text": "It came out of their own pocket.",
+   "start": 20.915,
+   "end": 22.465
+  },
+  {
+   "i": 8,
+   "text": "Here's how to avoid it.",
+   "start": 22.933,
+   "end": 24.256
+  },
+  {
+   "i": 9,
+   "text": "Add up your last four quarters.",
+   "start": 24.396,
+   "end": 26.05
+  },
+  {
+   "i": 10,
+   "text": "If you're close to thirty thousand, register before you cross it.",
+   "start": 26.237,
+   "end": 29.233
+  },
+  {
+   "i": 11,
+   "text": "Then add HST to every invoice.",
+   "start": 29.42,
+   "end": 31.533
+  },
+  {
+   "i": 12,
+   "text": "Not sure where you stand? Comment HST, and we'll explain.",
+   "start": 32.0,
+   "end": 35.014
+  },
+  {
+   "i": 13,
+   "text": "So before you say \"I didn't know\"... check your last four quarters.",
+   "start": 35.435,
+   "end": 38.505
+  }
+ ]
+}
