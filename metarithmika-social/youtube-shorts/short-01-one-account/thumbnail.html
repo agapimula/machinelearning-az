@@ -1,0 +1,51 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Thumbnail</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#111A22;font-family:Inter,sans-serif;color:#E9E6DE}
+.v{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse 90% 50% at 50% 42%,#22313e 0%,#111A22 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px;padding:260px 70px 300px}
+.h{font-family:"Playfair Display",serif;font-weight:800;text-align:center;line-height:1.02;letter-spacing:-1px}
+.v .h{font-size:132px}
+.red{color:#F0866B}.gold{color:#EFD397}
+.stmt{background:#F7F6F2;color:#111A22;border-radius:30px;padding:30px 36px;box-shadow:0 40px 90px rgba(0,0,0,.6);transform:rotate(-3deg)}
+.tx{display:flex;align-items:center;gap:22px;padding:18px 4px;border-top:2px solid #e2ddd0;font-weight:800}
+.tx:first-child{border-top:0}
+.nm{font-family:"Courier New",monospace;font-weight:700;flex:1;white-space:nowrap}
+.q{flex:none;border-radius:50%;background:#C2492E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900}
+.v .stmt{width:860px}.v .tx{font-size:42px}.v .q{width:70px;height:70px;font-size:50px}
+.pill{background:#D9B86F;color:#111A22;font-weight:900;border-radius:999px;text-align:center}
+.v .pill{font-size:60px;padding:26px 54px}
+.brand{position:absolute;display:flex;align-items:center;gap:16px;font-weight:800;letter-spacing:5px;color:#EFD397}
+.v .brand{bottom:120px;font-size:34px}.brand img{width:80px;height:80px}
+.w{position:relative;width:1280px;height:720px;overflow:hidden;background:radial-gradient(ellipse 70% 80% at 70% 50%,#22313e 0%,#111A22 72%);display:flex;align-items:center;gap:40px;padding:50px 60px}
+.w .left{flex:1;display:flex;flex-direction:column;gap:34px}
+.w .h{font-size:104px;text-align:left}
+.w .pill{font-size:44px;padding:18px 36px;align-self:flex-start}
+.w .stmt{width:520px}.w .tx{font-size:28px}.w .q{width:48px;height:48px;font-size:34px}
+.w .brand{left:60px;bottom:34px;font-size:24px}.w .brand img{width:52px;height:52px}
+</style></head><body>
+<div class="v" id="v">
+  <div class="h">ONE BANK<br>ACCOUNT<span class="red">?</span></div>
+  <div class="stmt">
+    <div class="tx"><span class="nm">STAPLES #214</span>-$84.20<span class="q">?</span></div>
+    <div class="tx"><span class="nm">UBER TRIP</span>-$23.50<span class="q">?</span></div>
+    <div class="tx"><span class="nm">COSTCO</span>-$212.67<span class="q">?</span></div>
+    <div class="tx"><span class="nm">NETFLIX.COM</span>-$16.99<span class="q">?</span></div>
+  </div>
+  <div class="pill">Overpaying tax?</div>
+  <div class="brand"><img src="logo.png" alt="">METARITHMIKA</div>
+</div>
+<div class="w" id="w">
+  <div class="left">
+    <div class="h">ONE BANK<br>ACCOUNT<span class="red">?</span></div>
+    <div class="pill">Overpaying tax?</div>
+  </div>
+  <div class="stmt">
+    <div class="tx"><span class="nm">STAPLES #214</span>-$84.20<span class="q">?</span></div>
+    <div class="tx"><span class="nm">UBER TRIP</span>-$23.50<span class="q">?</span></div>
+    <div class="tx"><span class="nm">COSTCO</span>-$212.67<span class="q">?</span></div>
+    <div class="tx"><span class="nm">NETFLIX.COM</span>-$16.99<span class="q">?</span></div>
+  </div>
+  <div class="brand"><img src="logo.png" alt="">METARITHMIKA</div>
+</div>
+</body></html>

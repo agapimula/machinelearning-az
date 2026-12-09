@@ -1,0 +1,77 @@
+{
+ "total": 41.399,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "If your business and personal spending go through the same bank account, you're probably paying more tax than you need to.",
+   "start": 0.234,
+   "end": 5.887
+  },
+  {
+   "i": 2,
+   "text": "Let's test it.",
+   "start": 6.354,
+   "end": 7.427
+  },
+  {
+   "i": 3,
+   "text": "Here's a bank statement. Which of these four can you prove is a business expense? Comment the numbers.",
+   "start": 7.708,
+   "end": 12.444
+  },
+  {
+   "i": 4,
+   "text": "Pause and pick. Three. Two. One.",
+   "start": 12.725,
+   "end": 14.472
+  },
+  {
+   "i": 5,
+   "text": "Honestly? You can't tell. And neither can the CRA.",
+   "start": 15.22,
+   "end": 17.653
+  },
+  {
+   "i": 6,
+   "text": "When everything's mixed, deductions get missed, or claimed without proof.",
+   "start": 17.933,
+   "end": 21.254
+  },
+  {
+   "i": 7,
+   "text": "The fix takes ten minutes.",
+   "start": 21.768,
+   "end": 23.238
+  },
+  {
+   "i": 8,
+   "text": "Open a separate business account and a business card.",
+   "start": 23.424,
+   "end": 26.045
+  },
+  {
+   "i": 9,
+   "text": "Business expenses go there. Nothing personal does.",
+   "start": 26.232,
+   "end": 28.885
+  },
+  {
+   "i": 10,
+   "text": "Your bookkeeping gets faster, your deductions get easier to prove, and your accountant bill goes down.",
+   "start": 29.399,
+   "end": 34.245
+  },
+  {
+   "i": 11,
+   "text": "Comment SPLIT, and we'll send you our checklist.",
+   "start": 34.759,
+   "end": 36.874
+  },
+  {
+   "i": 12,
+   "text": "Because one bank account is the most expensive account you'll ever have.",
+   "start": 37.342,
+   "end": 40.745
+  }
+ ]
+}
