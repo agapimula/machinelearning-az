@@ -78,18 +78,18 @@ Length: 25–45 seconds. Format: you, or a team member, talking to camera, plus 
 - **CTA:** "Save this for March, and follow for the next deadline."
 - **Loop line:** "…remember: June 15 is when you file, not when you pay."
 
-## 6. "What $250 a month actually buys"
-**Trigger: anchoring.** Show the expensive option first, so the real price feels reasonable by comparison.
+## 6. "A full-time salary, or a whole team for less?"
+**Trigger: anchoring.** Show the expensive option first, so the real price feels reasonable by comparison. Compare like with like: a business big enough to need a full-time bookkeeper is not on the starter plan.
 
-- **Spoken hook:** "A full-time bookkeeper in Ottawa costs around fifty thousand a year. Here's how small businesses get one for a fraction of that."
-- **On-screen:** $50,000/YEAR vs FROM $250/MONTH
+- **Spoken hook:** "A full-time bookkeeper in Ottawa costs over fifty thousand dollars a year. And that's before CPP, EI, vacation pay and training."
+- **On-screen:** $50,000+/YEAR
 - **Script:**
-  Most small businesses don't need a full-time person. They need someone who knows their numbers every month: reconciliations, sales tax filing, statements, reminders before every CRA deadline.
-  That's what a virtual accounting department is. Same people, month after month, for a monthly fee, with no salary, no benefits and no training.
-  Our plans start at two hundred and fifty dollars a month, and there's no long-term contract.
+  Here's how growing businesses get the same work for less. You don't need to hire someone full time. You need someone who knows your numbers every month: reconciliations, sales tax filing, monthly statements, and a reminder before every CRA deadline.
+  That's a virtual accounting department. The same people, month after month, for one monthly fee.
+  For the work of a full-time bookkeeper, that's around $2,500 to $3,000 a month, with no CPP, no EI, no vacation pay and no long-term contract. Smaller business? Plans start at $250 a month.
 - **CTA:** "See the plans. Link in the description."
-- **Loop line:** "…fifty thousand, or two-fifty. Which one sounds like your business?"
-- *Before posting, check the salary figure against current Ottawa job postings and adjust.*
+- **Loop line:** "…a full-time salary, or a whole team for less. Which one sounds like your business?"
+- *Source for the salary: Job Bank median wage for bookkeepers in the Ottawa region, $28/hour, about $54,600 a year full-time (updated November 2023).*
 
 ## 7. "Non-profit treasurers, this one's for you"
 **Trigger: identity and belonging.** Calling out a specific group by name ("this one's for you") makes those viewers feel personally seen, and they stop scrolling.

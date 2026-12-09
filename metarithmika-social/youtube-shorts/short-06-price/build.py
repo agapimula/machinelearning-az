@@ -4,7 +4,7 @@ import json, html, re
 T = json.load(open('timing.json')); S = {s['i']: s for s in T['sentences']}
 TOTAL = round(T['total'] + 0.05, 2)
 def st(i, frac=0.0): s = S[i]; return round(s['start'] + (s['end'] - s['start']) * frac, 3)
-B = [0, 7.6, 11.25, 22.95, 28.45, 33.1, TOTAL]
+B = [0, round(S[3]["start"]-0.2,2), round(S[4]["start"]-0.2,2), round(S[7]["start"]-0.2,2), round(S[9]["start"]-0.2,2), round(S[12]["start"]-0.2,2), TOTAL]
 
 caps = []
 for s in T['sentences']:
@@ -55,12 +55,13 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22
 .months{display:flex;gap:8px}
 .months span{width:62px;padding:12px 0;border-radius:12px;background:#19232C;border:1px solid #2c3a47;font-size:22px;font-weight:700;color:#A9B2BA}
 /* S5 */
-.bars{display:flex;align-items:flex-end;justify-content:center;gap:90px;height:620px}
+.bars{display:flex;align-items:flex-end;justify-content:center;gap:70px;height:600px}
+.small{font-size:34px;color:#A9B2BA;border-top:2px solid #2c3a47;padding-top:26px;max-width:860px}
 .bar{display:flex;flex-direction:column;align-items:center;gap:18px}
 .bar .v{font-size:56px;font-weight:800;font-variant-numeric:tabular-nums}
-.bar .col{width:250px;border-radius:22px 22px 0 0;transform-origin:bottom center}
+.bar .col{width:240px;border-radius:22px 22px 0 0;transform-origin:bottom center}
 .bar.a .col{height:420px;background:#3a4753}
-.bar.b .col{height:26px;background:#D9B86F}
+.bar.b .col{height:302px;background:linear-gradient(#D9B86F 0 17%,#c4a058 17%)}
 .bar.a .v{color:#A9B2BA}.bar.b .v{color:#D9B86F}
 .bar .l{font-size:32px;font-weight:600;color:#A9B2BA}
 .note{font-size:36px;color:#E9E6DE}
@@ -89,7 +90,7 @@ body = f"""
   {sc(2,2,2)}<div class="content">
     <div class="strike">$50,000<i></i></div>
     <h2 class="h serif" id="s2a">Same work.</h2>
-    <h2 class="h serif gold" id="s2b">A fraction of the cost.</h2>
+    <h2 class="h serif gold" id="s2b">For less.</h2>
   </div></div>
   {sc(3,3,1)}<div class="content">
     <h2 class="h serif" id="s3h">You don&rsquo;t need a <span class="gold">full&#8209;time hire.</span></h2>
@@ -115,13 +116,14 @@ body = f"""
   {sc(5,5,1)}<div class="content">
     <div class="bars">
       <div class="bar a"><div class="v">$4,167+</div><div class="col"></div><div class="l">In-house, per month</div></div>
-      <div class="bar b"><div class="v">$<span id="n2">0</span></div><div class="col"></div><div class="l">Metarithmika, from</div></div>
+      <div class="bar b"><div class="v">$2,500&ndash;3,000</div><div class="col"></div><div class="l">Metarithmika team</div></div>
     </div>
-    <div class="note">Per month · <span class="gold">No long-term contract</span></div>
+    <div class="note">No CPP · No EI · No vacation pay · <span class="gold">No contract</span></div>
+    <div class="small">Smaller business? Plans from <span class="gold">$250/month</span></div>
   </div></div>
   {sc(6,6,2)}<div class="content">
     <div class="cta" id="cta">See the plans <svg viewBox="0 0 24 24"><path d="M12 4v14m0 0-6-6m6 6 6-6" stroke="#111A22" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-    <p class="q serif" id="q"><span>$50,000 a year</span> or <span class="gold">$250 a month?</span></p>
+    <p class="q serif" id="q"><span>A full-time salary,</span> <span class="gold">or a whole team for less?</span></p>
     <img class="logo" src="logo.png" alt="Metarithmika logo">
     <div class="url">metarithmika.ca</div>
   </div></div>
@@ -179,18 +181,18 @@ tl.to("#s4 .m", {{ backgroundColor: "#D9B86F", color: "#111A22", duration: 0.15,
 fade("#s5", B[4]);
 tl.from("#s5 .bar.a .col", {{ scaleY: 0, duration: 0.8, ease: "power3.out" }}, B[4] + 0.2);
 tl.from("#s5 .bar.a .v, #s5 .bar.a .l", {{ opacity: 0, duration: 0.4, ease: "power1.out" }}, B[4] + 0.6);
-tl.from("#s5 .bar.b .col", {{ scaleY: 0, duration: 0.6, ease: "back.out(2)" }}, {st(9, 0.25)});
-tl.from("#s5 .bar.b .v, #s5 .bar.b .l", {{ opacity: 0, duration: 0.4, ease: "power1.out" }}, {st(9, 0.25)});
-count("n2", 250, {st(9, 0.25)}, 1.0, v => Math.round(v));
-tl.from("#s5 .note", {{ opacity: 0, y: 24, duration: 0.5, ease: "power2.out" }}, {st(9, 0.7)});
+tl.from("#s5 .bar.b .col", {{ scaleY: 0, duration: 0.8, ease: "power3.out" }}, {st(9, 0.45)});
+tl.from("#s5 .bar.b .v, #s5 .bar.b .l", {{ opacity: 0, duration: 0.4, ease: "power1.out" }}, {st(9, 0.55)});
+tl.from("#s5 .note", {{ opacity: 0, y: 24, duration: 0.5, ease: "power2.out" }}, {st(10)});
+tl.from("#s5 .small", {{ opacity: 0, y: 24, duration: 0.5, ease: "power2.out" }}, {st(11)});
 
 /* S6 */
 fade("#s6", B[5]);
 tl.from("#cta", {{ opacity: 0, y: 50, duration: 0.6, ease: "back.out(1.5)" }}, B[5] + 0.2);
 tl.to("#cta svg", {{ y: 8, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }}, B[5] + 0.8);
-tl.from("#q span", {{ opacity: 0, y: 40, duration: 0.6, stagger: 0.9, ease: "power3.out" }}, {st(11)});
-tl.from("#s6 .logo", {{ opacity: 0, scale: 0.8, duration: 0.6, ease: "expo.out" }}, {st(11, 0.55)});
-tl.from("#s6 .url", {{ opacity: 0, duration: 0.5, ease: "power1.out" }}, {st(11, 0.7)});
+tl.from("#q span", {{ opacity: 0, y: 40, duration: 0.6, stagger: 1.0, ease: "power3.out" }}, {st(13)});
+tl.from("#s6 .logo", {{ opacity: 0, scale: 0.8, duration: 0.6, ease: "expo.out" }}, {st(13, 0.6)});
+tl.from("#s6 .url", {{ opacity: 0, duration: 0.5, ease: "power1.out" }}, {st(13, 0.75)});
 
 const CAPS = {cap_js};
 CAPS.forEach(([a, b], n) => {{

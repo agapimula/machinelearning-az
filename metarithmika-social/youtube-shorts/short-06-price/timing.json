@@ -1,5 +1,5 @@
 {
- "total": 40.254,
+ "total": 47.455,
  "sentences": [
   {
    "i": 1,
@@ -15,57 +15,69 @@
   },
   {
    "i": 3,
-   "text": "Here's how small businesses get the same work for a fraction of that.",
+   "text": "Here's how growing businesses get the same work for less.",
    "start": 7.806,
-   "end": 10.93
+   "end": 10.531
   },
   {
    "i": 4,
-   "text": "Most small businesses don't need a full-time person.",
-   "start": 11.444,
-   "end": 14.091
+   "text": "You don't need to hire someone full time.",
+   "start": 11.045,
+   "end": 13.085
   },
   {
    "i": 5,
-   "text": "They need someone who knows their numbers every month.",
-   "start": 14.231,
-   "end": 16.663
+   "text": "You need someone who knows your numbers every month.",
+   "start": 13.225,
+   "end": 15.439
   },
   {
    "i": 6,
    "text": "Reconciliations, sales tax filing, monthly statements, and a reminder before every CRA deadline.",
-   "start": 16.85,
-   "end": 22.636
+   "start": 15.626,
+   "end": 21.412
   },
   {
    "i": 7,
    "text": "That's a virtual accounting department.",
-   "start": 23.15,
-   "end": 25.133
+   "start": 21.926,
+   "end": 23.909
   },
   {
    "i": 8,
    "text": "The same people, month after month, for one monthly fee.",
-   "start": 25.273,
-   "end": 28.119
+   "start": 24.049,
+   "end": 26.895
   },
   {
    "i": 9,
-   "text": "Our plans start at two hundred and fifty dollars a month, with no long-term contract.",
-   "start": 28.633,
-   "end": 32.827
+   "text": "For the work of a full-time bookkeeper, that's around twenty-five hundred to three thousand dollars a month.",
+   "start": 27.409,
+   "end": 32.138
   },
   {
    "i": 10,
-   "text": "See the plans. Link in the description.",
-   "start": 33.294,
-   "end": 35.297
+   "text": "No CPP, no EI, no vacation pay, and no long-term contract.",
+   "start": 32.372,
+   "end": 36.289
   },
   {
    "i": 11,
-   "text": "Fifty thousand a year, or two-fifty a month. Which one sounds like your business?",
-   "start": 35.671,
-   "end": 39.6
+   "text": "Smaller business? Plans start at two hundred and fifty dollars a month.",
+   "start": 36.756,
+   "end": 39.857
+  },
+  {
+   "i": 12,
+   "text": "See the plans. Link in the description.",
+   "start": 40.324,
+   "end": 42.327
+  },
+  {
+   "i": 13,
+   "text": "A full-time salary, or a whole team for less. Which one sounds like your business?",
+   "start": 42.701,
+   "end": 46.8
   }
  ]
 }
