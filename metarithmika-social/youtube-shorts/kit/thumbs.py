@@ -3,7 +3,7 @@
 import subprocess, os
 T = {
  'short-11-deductible-or-not': (4672, 4, 'Can you <span class="gold">write this off?</span>', ['Client lunch', 'Gym', 'Parking ticket', 'Laptop'], 'TAKE THE TEST'),
- 'short-12-write-off-math': (47014, 4, '&ldquo;Just write it off&rdquo; <span class="red">costs you $878</span>', ['$1,000 spent', '&minus;$122 tax', '= $878 gone'], 'THE REAL MATH'),
+ 'short-12-write-off-math': (47014, 4, '&ldquo;Just write it off&rdquo; <span class="red">costs you $888</span>', ['$1,000 spent', '&minus;$112 tax', '= $888 gone'], 'THE REAL MATH'),
  'short-13-platforms-report': (42123, 3, 'The CRA <span class="gold">already knows</span>', ['Selling online', 'Renting a room', 'Driving &amp; delivery'], 'APPS REPORT YOU'),
  'short-14-hst-trust': (21780, 3, '<span class="red">$130</span> of this <span class="gold">was never yours</span>', ['$1,130 paid', '$130 is HST'], 'ONTARIO HST'),
  'short-15-never-do': (45922, 3, '3 things I&rsquo;d <span class="red">never</span> do', ['No-receipt cash', 'Ignored instalments', '60-day invoices'], 'BOOKKEEPER RULES'),

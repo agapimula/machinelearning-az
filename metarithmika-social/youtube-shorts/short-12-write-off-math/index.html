@@ -39,9 +39,11 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22
 .url{font-size:36px;font-weight:600;letter-spacing:2px}
 
 .quote{position:absolute;left:70px;right:70px;top:190px;background:rgba(17,26,34,.82);border:3px solid #D9B86F;border-radius:30px;padding:30px 20px;text-align:center;font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:104px;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.8)}
+.kinds{display:flex;gap:20px;width:900px}.kd{flex:1;border-radius:22px;padding:18px;border:4px solid;display:flex;flex-direction:column;align-items:center;background:#19232C}
+.kd b{font-size:64px;font-weight:900}.kd span{font-size:26px;font-weight:700}.kd.ok{border-color:#D9B86F;color:#EFD397}.kd.x{border-color:#C2492E;color:#F0A08A}
 .ledger{width:900px;display:flex;flex-direction:column;gap:0;padding:20px 40px}
 .ledger h4{margin:6px 0 4px;font-size:28px;letter-spacing:5px;color:#5a6470;text-align:left}
-.ln{display:flex;justify-content:space-between;align-items:center;padding:30px 0;border-top:2px solid #e2ddd0;font-size:44px;font-weight:600}
+.ln{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-top:2px solid #e2ddd0;font-size:44px;font-weight:600}
 .ln em{font-style:normal;color:#5a6470;font-size:34px}
 .ln b{font-size:64px;font-weight:800}.ln.tot{border-top:4px solid #111A22}
 .green{color:#2e7d43}.redd{color:#B23B22}
@@ -51,86 +53,96 @@ html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22
 .tile small{font-size:28px;letter-spacing:1px;font-weight:600;margin-top:12px}
 .tile.ok{border-color:#D9B86F;color:#EFD397}.tile.x{border-color:#C2492E;color:#F0A08A}
 </style></head><body>
-<div id="root" data-composition-id="short-12-write-off-math" data-start="0" data-duration="28.41" data-width="1080" data-height="1920">
-<audio id="vo" src="narration.wav" data-start="0" data-duration="28.359" data-track-index="0" data-volume="1"></audio>
+<div id="root" data-composition-id="short-12-write-off-math" data-start="0" data-duration="35.79" data-width="1080" data-height="1920">
+<audio id="vo" src="narration.wav" data-start="0" data-duration="35.738" data-track-index="0" data-volume="1"></audio>
 <div class="vw" id="vw1" style="z-index:1"><video id="v1" src="broll/s1.mp4" data-start="0" data-duration="3.81" data-track-index="5" muted playsinline></video></div>
 <div id="s1" class="scene clip" data-start="0" data-duration="3.81" data-track-index="1" style="z-index:2"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="quote" id="qt">&ldquo;Just write it off.&rdquo;</div></div>
 <div class="panel"><div class="h2 serif" id="p1">The most expensive sentence <span class="red">in small business</span></div></div></div>
-<div id="s2" class="scene clip plain" data-start="3.41" data-duration="14.23" data-track-index="2" style="z-index:4;opacity:0"><div class="content">
-<div class="badge" id="b2">ONTARIO CORP &middot; 12.2% RATE</div>
+<div id="s2" class="scene clip plain" data-start="3.41" data-duration="21.61" data-track-index="2" style="z-index:4;opacity:0"><div class="content" style="gap:28px">
+<div class="badge" id="b2">ONTARIO SMALL CORPORATION</div>
+<div class="kinds"><div class="kd ok" id="kd1"><b>11.2%</b><span>Income tax on profit</span></div><div class="kd x" id="kd2"><b>13%</b><span>HST on sales &middot; a different tax</span></div></div>
 <div class="paper ledger" id="lg"><h4>THE REAL MATH</h4>
  <div class="ln" id="l1"><span>You spend</span><b class="num" id="n1">$1,000</b></div>
- <div class="ln" id="l2"><span>Tax saved <em>(12.2%)</em></span><b class="num green" id="n2">&minus;$122</b></div>
- <div class="ln tot" id="l3"><span>Still out of pocket</span><b class="num redd" id="n3">$878</b></div>
+ <div class="ln" id="l2"><span>Income tax saved <em>(11.2%)</em></span><b class="num green" id="n2">&minus;$112</b></div>
+ <div class="ln tot" id="l3"><span>Still out of pocket</span><b class="num redd" id="n3">$888</b></div>
 </div>
-<div class="note" id="nt">Sole proprietor? Your saving depends on your personal tax bracket.</div></div></div>
-<div class="vw" id="vw3" style="z-index:5;opacity:0"><video id="v3" src="broll/s3.mp4" data-start="17.24" data-duration="5.54" data-track-index="5" muted playsinline></video></div>
-<div id="s3" class="scene clip" data-start="17.24" data-duration="5.54" data-track-index="1" style="z-index:6;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="vs"><div class="tile ok" id="t1">DISCOUNT<small>&#10003; what a write-off is</small></div><div class="tile x" id="t2">REFUND<small>&#10007; what it isn&rsquo;t</small></div></div></div>
+<div class="note" id="nt">Corporate rate: 9% federal + 2.2% Ontario (from July 1, 2026). Sole proprietor? Your personal bracket applies.</div></div></div>
+<div class="vw" id="vw3" style="z-index:5;opacity:0"><video id="v3" src="broll/s3.mp4" data-start="24.62" data-duration="5.54" data-track-index="5" muted playsinline></video></div>
+<div id="s3" class="scene clip" data-start="24.62" data-duration="5.54" data-track-index="1" style="z-index:6;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="vs"><div class="tile ok" id="t1">DISCOUNT<small>&#10003; what a write-off is</small></div><div class="tile x" id="t2">REFUND<small>&#10007; what it isn&rsquo;t</small></div></div></div>
 <div class="panel"><div class="h2 serif" id="p3">Only buy it if <span class="gold">the business needs it</span></div></div></div>
-<div id="s4" class="scene clip plain" data-start="22.38" data-duration="6.03" data-track-index="2" style="z-index:8;opacity:0"><div class="content"><div class="cta">
+<div id="s4" class="scene clip plain" data-start="29.76" data-duration="6.03" data-track-index="2" style="z-index:8;opacity:0"><div class="content"><div class="cta">
 <div class="bubble" id="bub"><small>Comment</small><b>RATE</b></div>
 <div style="font-size:40px;font-weight:600;max-width:880px" id="ctal">We&rsquo;ll show you your <span class="gold">real tax rate</span></div>
 <h2 class="h serif" id="ctah" style="font-size:60px">The cheapest write-off is <span class="gold">the one you didn&rsquo;t need.</span></h2>
 <img class="logo" id="ctalogo" src="logo.png" alt="Metarithmika logo"><div class="url" id="ctaurl">metarithmika.ca</div></div></div></div>
-<div id="caps" class="clip" data-start="0" data-duration="28.41" data-track-index="3">
+<div id="caps" class="clip" data-start="0" data-duration="35.79" data-track-index="3">
 <div class="cap" id="c0">Just write it off.</div>
 <div class="cap" id="c1">The most expensive sentence</div>
 <div class="cap" id="c2">in small business.</div>
-<div class="cap" id="c3">Here&#x27;s the real math</div>
-<div class="cap" id="c4">for an Ontario corporation</div>
-<div class="cap" id="c5">on the small business</div>
-<div class="cap" id="c6">rate.</div>
-<div class="cap" id="c7">You spend one thousand</div>
-<div class="cap" id="c8">dollars to save on</div>
-<div class="cap" id="c9">tax.</div>
-<div class="cap" id="c10">At twelve point two</div>
-<div class="cap" id="c11">percent,</div>
-<div class="cap" id="c12">your tax bill drops</div>
-<div class="cap" id="c13">by one hundred and</div>
-<div class="cap" id="c14">twenty-two dollars.</div>
-<div class="cap" id="c15">So you&#x27;re still out</div>
-<div class="cap" id="c16">eight hundred and seventy-eight.</div>
-<div class="cap" id="c17">A write-off is a</div>
-<div class="cap" id="c18">discount,</div>
-<div class="cap" id="c19">not a refund.</div>
-<div class="cap" id="c20">Only buy it if</div>
-<div class="cap" id="c21">the business actually needs</div>
-<div class="cap" id="c22">it.</div>
-<div class="cap" id="c23">Want to know your</div>
-<div class="cap" id="c24">real tax rate?</div>
-<div class="cap" id="c25">Comment RATE.</div>
-<div class="cap" id="c26">Because the cheapest write-off</div>
-<div class="cap" id="c27">is the one you</div>
-<div class="cap" id="c28">didn&#x27;t need.</div>
+<div class="cap" id="c3">A write-off lowers your</div>
+<div class="cap" id="c4">profit,</div>
+<div class="cap" id="c5">and your corporation pays</div>
+<div class="cap" id="c6">income tax on that</div>
+<div class="cap" id="c7">profit.</div>
+<div class="cap" id="c8">For a small Ontario</div>
+<div class="cap" id="c9">corporation,</div>
+<div class="cap" id="c10">that income tax is</div>
+<div class="cap" id="c11">eleven point two percent.</div>
+<div class="cap" id="c12">That&#x27;s not the thirteen</div>
+<div class="cap" id="c13">percent HST you charge</div>
+<div class="cap" id="c14">on sales.</div>
+<div class="cap" id="c15">So you spend one</div>
+<div class="cap" id="c16">thousand dollars to save</div>
+<div class="cap" id="c17">on tax.</div>
+<div class="cap" id="c18">Your income tax bill</div>
+<div class="cap" id="c19">drops by one hundred</div>
+<div class="cap" id="c20">and twelve dollars.</div>
+<div class="cap" id="c21">So you&#x27;re still out</div>
+<div class="cap" id="c22">eight hundred and eighty-eight.</div>
+<div class="cap" id="c23">A write-off is a</div>
+<div class="cap" id="c24">discount,</div>
+<div class="cap" id="c25">not a refund.</div>
+<div class="cap" id="c26">Only buy it if</div>
+<div class="cap" id="c27">the business actually needs</div>
+<div class="cap" id="c28">it.</div>
+<div class="cap" id="c29">Want to know your</div>
+<div class="cap" id="c30">real tax rate?</div>
+<div class="cap" id="c31">Comment RATE.</div>
+<div class="cap" id="c32">Because the cheapest write-off</div>
+<div class="cap" id="c33">is the one you</div>
+<div class="cap" id="c34">didn&#x27;t need.</div>
 </div>
 </div>
 <script src="gsap.min.js"></script>
 <script>
 window.__timelines = window.__timelines || {};
 const tl = gsap.timeline({ paused: true });
-tl.fromTo("#s2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},3.41);tl.fromTo("#s3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},17.24);tl.fromTo("#vw3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},17.24);tl.fromTo("#s4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},22.38);
+tl.fromTo("#s2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},3.41);tl.fromTo("#s3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},24.62);tl.fromTo("#vw3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},24.62);tl.fromTo("#s4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},29.76);
 
 tl.from("#qt",{opacity:0,scale:1.5,duration:0.45,ease:"power4.out"},0.1);
 tl.to("#qt",{rotation:-2,duration:0.08,repeat:5,yoyo:true,ease:"none"},0.7);
 tl.from("#p1",{opacity:0,y:40,duration:0.6,ease:"power3.out"},1.48);
 tl.from("#b2",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},3.611);
-tl.from("#lg",{opacity:0,y:80,duration:0.6,ease:"expo.out"},5.095);
-tl.from("#l1",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},7.583);
-tl.fromTo("#n1",{textContent:0},{textContent:1000,duration:0.9,ease:"power2.out",snap:{textContent:1},modifiers:{textContent:v=>"$"+Math.round(v).toLocaleString("en-CA")},immediateRender:false},7.583);
-tl.from("#l2",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},11.784);
-tl.from("#l3",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},14.87);
-tl.fromTo("#n3",{scale:1},{scale:1.18,duration:0.25,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},16.022);
-tl.from("#nt",{opacity:0,y:20,duration:0.5,ease:"power2.out"},15.331);
-tl.from("#t1",{opacity:0,x:-120,duration:0.5,ease:"expo.out"},17.892);
-tl.from("#t2",{opacity:0,x:120,duration:0.5,ease:"expo.out"},18.575);
-tl.to("#t2",{opacity:0.35,scale:0.9,duration:0.4,ease:"power2.out"},19.601);
-tl.from("#p3",{opacity:0,y:40,duration:0.6,ease:"power3.out"},19.977);
-tl.from("#bub",{opacity:0,scale:0.6,y:40,duration:0.6,ease:"back.out(1.8)"},22.582);
-tl.to("#bub",{scale:1.06,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},22.582+0.7);
-tl.from("#ctal",{opacity:0,y:30,duration:0.5,ease:"power2.out"},22.582+0.4);
-tl.from("#ctah",{opacity:0,y:40,duration:0.6,ease:"power3.out"},25.117);
-tl.from("#ctalogo, #ctaurl",{opacity:0,y:30,duration:0.5,stagger:0.12,ease:"power2.out"},25.117+0.3);
-const CAPS = [[0.234, 1.124], [1.124, 2.459], [2.459, 3.349], [3.611, 4.642], [4.642, 5.982], [5.982, 7.064], [7.064, 7.322], [7.583, 8.792], [8.792, 9.781], [9.781, 10.001], [10.263, 11.258], [11.258, 11.677], [11.677, 12.672], [12.672, 13.614], [13.614, 14.609], [14.87, 15.728], [15.728, 17.174], [17.436, 18.396], [18.396, 18.935], [18.935, 19.715], [19.977, 20.723], [20.723, 22.16], [22.16, 22.32], [22.582, 23.46], [23.46, 24.183], [24.183, 24.855], [25.117, 26.564], [26.564, 27.239], [27.239, 27.818]];
+tl.from("#kd1",{opacity:0,x:-80,duration:0.5,ease:"expo.out"},5.799);
+tl.from("#kd2",{opacity:0,x:80,duration:0.5,ease:"expo.out"},11.634);
+tl.to("#kd2",{opacity:0.45,scale:0.92,duration:0.4},15.397);
+tl.from("#lg",{opacity:0,y:80,duration:0.6,ease:"expo.out"},16.035);
+tl.from("#l1",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},16.292);
+tl.fromTo("#n1",{textContent:0},{textContent:1000,duration:0.9,ease:"power2.out",snap:{textContent:1},modifiers:{textContent:v=>"$"+Math.round(v).toLocaleString("en-CA")},immediateRender:false},16.292);
+tl.from("#l2",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},18.871);
+tl.from("#l3",{opacity:0,x:-60,duration:0.4,ease:"power3.out"},22.358);
+tl.fromTo("#n3",{scale:1},{scale:1.18,duration:0.25,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},25.955);
+tl.from("#nt",{opacity:0,y:20,duration:0.5,ease:"power2.out"},22.797);
+tl.from("#t1",{opacity:0,x:-120,duration:0.5,ease:"expo.out"},25.271);
+tl.from("#t2",{opacity:0,x:120,duration:0.5,ease:"expo.out"},23.456);
+tl.to("#t2",{opacity:0.35,scale:0.9,duration:0.4,ease:"power2.out"},26.981);
+tl.from("#p3",{opacity:0,y:40,duration:0.6,ease:"power3.out"},27.356);
+tl.from("#bub",{opacity:0,scale:0.6,y:40,duration:0.6,ease:"back.out(1.8)"},29.961);
+tl.to("#bub",{scale:1.06,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},29.961+0.7);
+tl.from("#ctal",{opacity:0,y:30,duration:0.5,ease:"power2.out"},29.961+0.4);
+tl.from("#ctah",{opacity:0,y:40,duration:0.6,ease:"power3.out"},32.496);
+tl.from("#ctalogo, #ctaurl",{opacity:0,y:30,duration:0.5,stagger:0.12,ease:"power2.out"},32.496+0.3);
+const CAPS = [[0.234, 1.124], [1.124, 2.459], [2.459, 3.349], [3.611, 4.869], [4.869, 5.252], [5.252, 6.619], [6.619, 7.603], [7.603, 7.986], [8.247, 9.364], [9.364, 10.07], [10.07, 11.128], [11.128, 12.598], [12.598, 13.95], [13.95, 15.244], [15.244, 15.773], [16.035, 16.911], [16.911, 18.226], [18.226, 18.609], [18.871, 19.964], [19.964, 21.057], [21.057, 22.096], [22.358, 23.192], [23.192, 24.554], [24.815, 25.775], [25.775, 26.315], [26.315, 27.095], [27.356, 28.102], [28.102, 29.54], [29.54, 29.7], [29.961, 30.839], [30.839, 31.562], [31.562, 32.234], [32.496, 33.943], [33.943, 34.618], [34.618, 35.197]];
 CAPS.forEach(([a,b],n)=>{ tl.fromTo("#c"+n,{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.1,ease:"power2.out",immediateRender:false},a);
   tl.to("#c"+n,{opacity:0,duration:0.06,ease:"none"},Math.max(a+0.12,b-0.04)); });
 window.__timelines["short-12-write-off-math"] = tl;

@@ -12,7 +12,7 @@ def icon(p, c='#EFD397'): return f'<svg viewBox="0 0 24 24" width="80" height="8
 grid = ''.join(f'<div class="it" id="it{i}">{icon(p)}<span>{n}</span><i id="iq{i}">?</i></div>' for i, (n, p) in enumerate(ITEMS, 1))
 k.scene(1, f'''<div class="content">
 <div class="badge" id="b0">GAME</div>
-<h2 class="h serif" id="h0">Deductible <span class="gold">or not?</span></h2>
+<h2 class="h serif" id="h0">Deductible <span class="gold">or not?</span></h2><div class="sub" id="sub0">For your income tax</div>
 <div class="grid">{grid}</div></div>''')
 
 def dots(cur): return '<div class="dots">' + ''.join(f'<b class="{"on" if j == cur else ("done" if j < cur else "")}">{j}</b>' for j in range(1, 5)) + '</div>'
@@ -20,7 +20,7 @@ ROUNDS = [  # (question sentence, broll, stamp class, stamp text, small, panel h
  (2, 4672, 'half', '50%', 'DEDUCTIBLE', '<div class="h2 serif">Meals &amp; entertainment: <span class="gold">half is deductible</span></div>'),
  (4, 52079, 'no', 'NO', 'PERSONAL', '<div class="h2 serif">Personal, <span class="red">even if it&rsquo;s &ldquo;for stress&rdquo;</span></div>'),
  (6, 35890, 'no', 'NO', 'NEVER', '<div class="h2 serif">Government fines &amp; penalties: <span class="red">never deductible</span></div>'),
- (8, 1781, 'yes', 'YES', 'OVER TIME', '<div class="h2 serif">Deducted <span class="gold">over several years</span></div><div class="yrs"><i></i><i></i><i></i><i></i></div>')]
+ (8, 1781, 'yes', '100%', 'YEAR ONE', '<div class="h2 serif">Computers: <span class="gold">100% in the first year</span></div><div class="note2">If you start using it before 2027 &middot; income tax deduction</div>')]
 for r, (q, clip, cls, txt, small, panel) in enumerate(ROUNDS, 1):
     k.scene(q, f'''<div class="kicker">{dots(r)}</div>
 <div class="onband"><div class="qtag" id="q{r}">{r}/4 &middot; {ITEMS[r-1][0]}</div>
@@ -32,6 +32,7 @@ k.scene(10, cta('?/4', 'Comment your score out of four', 'Follow for <span class
 k.add(f'''
 tl.from("#b0",{{opacity:0,scale:0.5,duration:0.5,ease:"back.out(2)"}},0.1);
 tl.from("#h0",{{opacity:0,y:50,duration:0.6,ease:"expo.out"}},0.2);
+tl.from("#sub0",{{opacity:0,y:20,duration:0.4,ease:"power2.out"}},0.6);
 tl.from(".it",{{opacity:0,y:60,scale:0.85,duration:0.5,stagger:0.15,ease:"back.out(1.6)"}},{st(1,0.15)});
 tl.from(".it i",{{opacity:0,scale:0.2,duration:0.3,stagger:0.1,ease:"back.out(2.5)"}},{st(1,0.6)});''')
 for r, (q, *_rest) in enumerate(ROUNDS, 1):
@@ -42,7 +43,6 @@ tl.to("#ring{r}",{{strokeDashoffset:390,duration:{round(pause_end - st(q,0.7), 2
 tl.to("#tm{r}",{{opacity:0,scale:0.6,duration:0.2,ease:"power2.in"}},{pause_end - 0.1});
 tl.fromTo("#sp{r}",{{opacity:0,scale:2.4}},{{opacity:1,scale:1,duration:0.35,ease:"power4.in",immediateRender:false}},{pause_end});
 tl.from("#pn{r}",{{opacity:0,y:40,duration:0.5,ease:"power3.out"}},{st(q+1,0.25)});''')
-k.add(f'tl.from(".yrs i",{{scaleX:0,transformOrigin:"left center",duration:0.4,stagger:0.18,ease:"power2.out"}},{st(9,0.6)});')
 k.add(cta_js(6, st(10), st(11)))
 k.build('''
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;width:880px}
@@ -57,6 +57,8 @@ k.build('''
 .timer circle{fill:none;stroke-width:12}.timer .bg{stroke:#2c3a47}.timer .fg{stroke:#D9B86F;stroke-dasharray:390;stroke-dashoffset:0;stroke-linecap:round}
 .timer span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:72px;font-weight:900;color:#EFD397}
 .stamp{opacity:0}
+.sub{font-size:36px;font-weight:600;color:#A9B2BA;margin-top:-16px}
+.note2{font-size:32px;color:#A9B2BA;font-weight:600}
 .yrs{display:flex;gap:12px}.yrs i{display:block;width:150px;height:26px;border-radius:13px;background:#D9B86F}
 .yrs i:nth-child(2){opacity:.75}.yrs i:nth-child(3){opacity:.5}.yrs i:nth-child(4){opacity:.3}
 ''')

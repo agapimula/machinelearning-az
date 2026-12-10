@@ -24,8 +24,8 @@ Patterns that hold across business TikTok/Shorts (Virlo's data on viral business
 
 | Viral format (origin) | Canadian / Metarithmika adaptation | Short |
 |---|---|---|
-| "Can I write this off?" game (US) | 4 Canadian expenses, each with a timed pause to guess: 50% meals rule, gym = personal, fines never deductible, capital cost allowance | **#11 Deductible or not?** |
-| "Write-offs aren't free" myth-bust (US) | Real numbers for an Ontario CCPC at the 12.2% small business rate: spend $1,000 → save $122 → still out $878 | **#12 "Just write it off"** |
+| "Can I write this off?" game (US) | 4 Canadian expenses, each with a timed pause to guess: 50% meals rule, gym = personal, fines never deductible, computers 100% in year one | **#11 Deductible or not?** |
+| "Write-offs aren't free" myth-bust (US) | Real numbers for an Ontario small corporation at the 11.2% income tax rate (not HST): spend $1,000 → save $112 → still out $888 | **#12 "Just write it off"** |
 | 1099-K "the IRS already knows" panic (US) | CRA digital platform reporting rules (Part XX): platforms report sellers every January 31; the exclusion for under 30 sales of goods and $2,800 or less | **#13 The CRA already knows** |
 | "Sales tax isn't your money" (US/UK VAT) | Ontario HST at 13%, held in trust; a same-day transfer to a separate HST savings account | **#14 The 13% that was never yours** |
 | "Things I'd never do as a CPA" listicle (US) | Bookkeeper version: cash with no receipt, ignored CRA instalment reminders, 60-day-old invoices | **#15 3 things I'd never do** |
@@ -34,27 +34,25 @@ None of these repeat existing topics:
 - **January Instagram plan:** CRA dates, signs you need a bookkeeper, $250 plans, year-end checklist, guarantees, Spanish service, non-profits, quarterly GST/HST.
 - **Shorts scripts #1–10:** one account, shoebox, CRA letters, catch-up, June 15, salary vs team, non-profit treasurer, HST registration, receipt levels, Spanish.
 
-## 3. Fact checks behind the scripts
+## 3. Fact checks (federal and provincial government sources only, checked Dec 10, 2026)
 
-- **Meals and entertainment:**
-  - Generally limited to 50% (ITA s.67.1).
-  - Club dues and recreational facilities aren't deductible.
-  - Source: taxtips.ca, https://www.taxtips.ca/smallbusiness/meals-and-entertainment-deductions.htm
-- **Fines and penalties imposed under a law:** not deductible (ITA s.67.6). Source: https://www.taxtips.ca/smallbusiness/penaltiesandfines.htm
-- **Laptop:**
-  - Capital property, deducted over time through capital cost allowance.
-  - The video says "over several years" and doesn't quote a class or rate.
-- **Ontario small business rate:** 12.2% combined (9% federal + 3.2% Ontario) on active business income up to the limit.
-  - The video notes on screen that sole proprietors save at their personal marginal rate instead.
-- **Digital platform reporting:**
-  - Platforms report sellers' identity and earnings to the CRA every year, starting with calendar 2024, due January 31.
-  - Reportable sellers of goods exclude those with fewer than 30 sales and $2,800 or less.
-  - Sources:
-    - https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms.html
-    - https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms/who-is-affected.html
-    - https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2024/using-app-website-earn-income.html
-- **HST held in trust:** GST/HST collected is held in trust for the Crown. Ontario HST is 13%.
-- **Instalments (individuals):** required when net tax owing is more than $3,000 in the current year *and* in either of the two previous years. Instalment interest applies to late or missing payments.
+"Deductible" in these videos always means **deductible for income tax**: the cost can be subtracted from business income on the T2 (corporation) or T2125 (sole proprietor). It has nothing to do with HST.
+
+| Short | Claim | Status | Government source |
+|---|---|---|---|
+| #11 | Meals & entertainment: only 50% deductible | ✅ | [CRA: Business expenses](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses.html) |
+| #11 | Gym or sports club dues are not deductible | ✅ | [CRA: Business expenses](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses.html) (club dues for recreational or sporting facilities) |
+| #11 | Fines and penalties imposed under a law are not deductible | ✅ | [CRA T4002, Chapter 3](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html) |
+| #11 | Computers: 100% deducted in the first year if acquired after April 15, 2024 and available for use before 2027 | ✅ **(corrected; first draft said "over several years")** | [CRA: CCA classes (Class 50)](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes.html); enacted by [Bill C-15, Royal Assent March 26, 2026](https://www.parl.ca/legisinfo/en/bill/45-1/c-15). The rule for 2027 and later is a proposal ([Productivity Mega Deduction, Finance Canada](https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html)), so the video says "under the current rules" |
+| #12 | Federal small business rate 9% | ✅ | [CRA: Corporation tax rates](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html) |
+| #12 | Ontario small business rate 2.2% (from July 1, 2026), so 11.2% combined | ✅ **(corrected; first draft used the old 3.2% / 12.2%)** | [Ontario: Corporate Income Tax](https://www.ontario.ca/document/corporations-tax/corporate-income-tax); [CRA: Ontario small business deduction](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-small-business-deduction.html) |
+| #12 | 11.2% is income tax on profit, not the 13% HST | ✅ stated on screen | same as above |
+| #13 | Platforms report sellers to the CRA every year (from calendar 2024), due January 31; sellers of goods with fewer than 30 sales and $2,800 or less are excluded | ✅ | [CRA: Reporting rules for digital platform operators](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms.html), [Who is affected](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/reporting-rules-digital-platforms/who-is-affected.html) |
+| #14 | Ontario HST is 13% (5% federal + 8% Ontario) | ✅ | [CRA: GST/HST rates](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html) |
+| #14 | Collected GST/HST is held in trust until it's remitted | ✅ | [CRA RC4022, General Information for GST/HST Registrants](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html) |
+| #15 | Individual instalments are required when net tax owing is over $3,000 this year *and* in either of the two previous years | ✅ | [CRA: Who has to pay instalments](https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html). Budget 2026 *proposes* $7,500 from 2028 ([Budget 2026 tax measures](https://budget.canada.ca/2026/report-rapport/tm-mf-en.html)), which isn't law yet |
+| #15 | You need supporting documents (receipts) for expenses you claim | ✅ | [CRA: Business expenses](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses.html) |
+| #15 | "Follow up at 30 days" | Advice, not a law | — |
 
 ## 4. Free stock footage used
 

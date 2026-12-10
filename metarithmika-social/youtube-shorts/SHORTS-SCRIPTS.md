@@ -160,31 +160,32 @@ See `RESEARCH.md` for the competitor research, the fact checks and the footage l
 
 ## 11. "Deductible or not?" (interactive game)
 - **Adapted from:** US "Can I write this off?" game
-- **Length:** 38 s · **CTA:** Comment your score
+- **Length:** 40 s · **CTA:** Comment your score
 - **Files:** `short-11-deductible-or-not/metarithmika-short-11-deductible-or-not.mp4`, `short-11-deductible-or-not/thumbnail-vertical.jpg`
 - **Voice-over:**
-  > Four business expenses. You guess: deductible or not. Keep score.
-  > Number one: lunch with a client.
-  > Deductible, but only half. Meals and entertainment are capped at fifty percent.
-  > Number two: your gym membership.
-  > Not deductible. The CRA sees it as personal, even if you say it's for stress.
-  > Number three: a parking ticket outside a client's office.
-  > Not deductible. Fines and penalties from the government never are.
-  > Number four: a new laptop for the business.
-  > Deductible, but not all at once. It's written off over several years.
+  > Let's play a game. I'll show you four business expenses, and you guess if they lower your taxes.
+  > First up, lunch with a client.
+  > Yes, but only half. For tax, meals and entertainment are capped at fifty percent.
+  > Next, your gym membership.
+  > No. The CRA sees it as personal, even if you say it's for stress.
+  > Number three, a parking ticket outside a client's office.
+  > No. Fines and penalties from the government are never deductible.
+  > And last, a new laptop for your business.
+  > Yes. Under the current rules, a computer you start using before twenty twenty-seven can be written off in full, in the first year.
   > How many did you get right? Comment your score out of four.
   > And follow for the next round.
 
 ## 12. "Just write it off": the most expensive sentence
 - **Adapted from:** US "write-offs aren't free" myth-bust
-- **Length:** 28 s · **CTA:** Comment RATE
+- **Length:** 36 s · **CTA:** Comment RATE
 - **Files:** `short-12-write-off-math/metarithmika-short-12-write-off-math.mp4`, `short-12-write-off-math/thumbnail-vertical.jpg`
 - **Voice-over:**
   > Just write it off. The most expensive sentence in small business.
-  > Here's the real math for an Ontario corporation on the small business rate.
-  > You spend one thousand dollars to save on tax.
-  > At twelve point two percent, your tax bill drops by one hundred and twenty-two dollars.
-  > So you're still out eight hundred and seventy-eight.
+  > A write-off lowers your profit, and your corporation pays income tax on that profit.
+  > For a small Ontario corporation, that income tax is eleven point two percent. That's not the thirteen percent HST you charge on sales.
+  > So you spend one thousand dollars to save on tax.
+  > Your income tax bill drops by one hundred and twelve dollars.
+  > So you're still out eight hundred and eighty-eight.
   > A write-off is a discount, not a refund.
   > Only buy it if the business actually needs it.
   > Want to know your real tax rate? Comment RATE.
