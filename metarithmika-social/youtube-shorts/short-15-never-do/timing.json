@@ -1,0 +1,59 @@
+{
+ "total": 33.471,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "Three things I'd never do as a bookkeeper. Number three is the one most people miss.",
+   "start": 0.234,
+   "end": 4.337
+  },
+  {
+   "i": 2,
+   "text": "One: pay cash without getting a receipt.",
+   "start": 4.599,
+   "end": 6.649
+  },
+  {
+   "i": 3,
+   "text": "No receipt, no proof. And no proof can cost you the deduction.",
+   "start": 6.91,
+   "end": 9.997
+  },
+  {
+   "i": 4,
+   "text": "Two: ignore a CRA instalment reminder.",
+   "start": 10.259,
+   "end": 12.727
+  },
+  {
+   "i": 5,
+   "text": "If you owe more than three thousand dollars this year, and in one of the last two, the CRA expects quarterly instalments. Skip them, and interest builds.",
+   "start": 12.989,
+   "end": 20.548
+  },
+  {
+   "i": 6,
+   "text": "Three: let an unpaid invoice sit for sixty days.",
+   "start": 20.809,
+   "end": 23.445
+  },
+  {
+   "i": 7,
+   "text": "The older an invoice gets, the harder it is to collect. Follow up at thirty.",
+   "start": 23.707,
+   "end": 27.371
+  },
+  {
+   "i": 8,
+   "text": "Which one are you guilty of? Comment one, two, or three.",
+   "start": 27.633,
+   "end": 30.261
+  },
+  {
+   "i": 9,
+   "text": "And follow for more things bookkeepers never do.",
+   "start": 30.523,
+   "end": 32.93
+  }
+ ]
+}

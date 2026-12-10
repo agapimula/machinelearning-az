@@ -1,0 +1,11 @@
+Four business expenses. You guess: deductible or not. Keep score.
+Number one: lunch with a client. [p=1.1]
+Deductible, but only half. Meals and entertainment are capped at fifty percent.
+Number two: your gym membership. [p=1.1]
+Not deductible. The CRA sees it as personal, even if you say it's for stress.
+Number three: a parking ticket outside a client's office. [p=1.1]
+Not deductible. Fines and penalties from the government never are.
+Number four: a new laptop for the business. [p=1.1]
+Deductible, but not all at once. It's written off over several years.
+How many did you get right? Comment your score out of four.
+And follow for the next round.

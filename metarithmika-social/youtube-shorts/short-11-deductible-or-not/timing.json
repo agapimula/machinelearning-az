@@ -1,0 +1,71 @@
+{
+ "total": 37.78,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "Four business expenses. You guess: deductible or not. Keep score.",
+   "start": 0.234,
+   "end": 3.67
+  },
+  {
+   "i": 2,
+   "text": "Number one: lunch with a client.",
+   "start": 3.932,
+   "end": 5.612
+  },
+  {
+   "i": 3,
+   "text": "Deductible, but only half. Meals and entertainment are capped at fifty percent.",
+   "start": 6.64,
+   "end": 10.699
+  },
+  {
+   "i": 4,
+   "text": "Number two: your gym membership.",
+   "start": 10.961,
+   "end": 12.747
+  },
+  {
+   "i": 5,
+   "text": "Not deductible. The CRA sees it as personal, even if you say it's for stress.",
+   "start": 13.775,
+   "end": 18.065
+  },
+  {
+   "i": 6,
+   "text": "Number three: a parking ticket outside a client's office.",
+   "start": 18.327,
+   "end": 21.231
+  },
+  {
+   "i": 7,
+   "text": "Not deductible. Fines and penalties from the government never are.",
+   "start": 22.259,
+   "end": 25.657
+  },
+  {
+   "i": 8,
+   "text": "Number four: a new laptop for the business.",
+   "start": 25.918,
+   "end": 28.105
+  },
+  {
+   "i": 9,
+   "text": "Deductible, but not all at once. It's written off over several years.",
+   "start": 29.133,
+   "end": 32.573
+  },
+  {
+   "i": 10,
+   "text": "How many did you get right? Comment your score out of four.",
+   "start": 32.835,
+   "end": 35.372
+  },
+  {
+   "i": 11,
+   "text": "And follow for the next round.",
+   "start": 35.634,
+   "end": 37.239
+  }
+ ]
+}

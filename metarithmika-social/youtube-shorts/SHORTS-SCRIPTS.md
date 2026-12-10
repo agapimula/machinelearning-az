@@ -151,3 +151,86 @@ Length: 25–45 seconds. Format: you, or a team member, talking to camera, plus 
 
 ## How to film fast
 One session, 10 Shorts, about 90 minutes: same outfit, same background (your logo mug in shot), phone vertical at eye level, window light in front of you. Say each hook three different ways and the best take wins. Upload the raw clips and the Herk Edit Kit's `short-form-edit` skill can cut them, caption them and add the motion graphics.
+
+---
+
+# Round 2: research-based Shorts #11–15 (rendered with free Mixkit b-roll)
+
+See `RESEARCH.md` for the competitor research, the fact checks and the footage list. These five are produced as finished videos with a voice-over, so no filming is needed.
+
+## 11. "Deductible or not?" (interactive game)
+- **Adapted from:** US "Can I write this off?" game
+- **Length:** 38 s · **CTA:** Comment your score
+- **Files:** `short-11-deductible-or-not/metarithmika-short-11-deductible-or-not.mp4`, `short-11-deductible-or-not/thumbnail-vertical.jpg`
+- **Voice-over:**
+  > Four business expenses. You guess: deductible or not. Keep score.
+  > Number one: lunch with a client.
+  > Deductible, but only half. Meals and entertainment are capped at fifty percent.
+  > Number two: your gym membership.
+  > Not deductible. The CRA sees it as personal, even if you say it's for stress.
+  > Number three: a parking ticket outside a client's office.
+  > Not deductible. Fines and penalties from the government never are.
+  > Number four: a new laptop for the business.
+  > Deductible, but not all at once. It's written off over several years.
+  > How many did you get right? Comment your score out of four.
+  > And follow for the next round.
+
+## 12. "Just write it off": the most expensive sentence
+- **Adapted from:** US "write-offs aren't free" myth-bust
+- **Length:** 28 s · **CTA:** Comment RATE
+- **Files:** `short-12-write-off-math/metarithmika-short-12-write-off-math.mp4`, `short-12-write-off-math/thumbnail-vertical.jpg`
+- **Voice-over:**
+  > Just write it off. The most expensive sentence in small business.
+  > Here's the real math for an Ontario corporation on the small business rate.
+  > You spend one thousand dollars to save on tax.
+  > At twelve point two percent, your tax bill drops by one hundred and twenty-two dollars.
+  > So you're still out eight hundred and seventy-eight.
+  > A write-off is a discount, not a refund.
+  > Only buy it if the business actually needs it.
+  > Want to know your real tax rate? Comment RATE.
+  > Because the cheapest write-off is the one you didn't need.
+
+## 13. "The CRA may already have your numbers"
+- **Adapted from:** US 1099-K "the IRS already knows"
+- **Length:** 35 s · **CTA:** Comment PLATFORM
+- **Files:** `short-13-platforms-report/metarithmika-short-13-platforms-report.mp4`, `short-13-platforms-report/thumbnail-vertical.jpg`
+- **Voice-over:**
+  > Sell on Etsy, rent on Airbnb, or drive for Uber? The CRA may already have your numbers.
+  > Since twenty twenty-four, digital platforms report their sellers to the CRA every year.
+  > Your name, your address, and how much you earned.
+  > The deadline for platforms is January thirty-first.
+  > So if that income isn't on your tax return, the CRA can match it.
+  > Very small sellers can be excluded: under thirty sales of goods, and twenty-eight hundred dollars or less.
+  > Everyone else: keep your own records, and report all of it.
+  > Selling on a platform? Comment PLATFORM, and we'll tell you what to track.
+  > Because the CRA already knows. Make sure your books do too.
+
+## 14. "The 13% that was never yours"
+- **Adapted from:** US/UK "sales tax isn't your money"
+- **Length:** 31 s · **CTA:** Comment TRUST
+- **Files:** `short-14-hst-trust/metarithmika-short-14-hst-trust.mp4`, `short-14-hst-trust/thumbnail-vertical.jpg`
+- **Voice-over:**
+  > When a client pays you eleven hundred and thirty dollars in Ontario, a hundred and thirty of it was never yours.
+  > That's HST. You collect it for the government, and you hold it in trust.
+  > The trap? It sits in your account, looking like money you can spend.
+  > Then the return is due, and the cash is gone.
+  > The fix: every time you get paid, move the HST into a separate savings account.
+  > Same day. Don't touch it.
+  > When the return is due, the money is already waiting.
+  > Comment TRUST, and we'll send you the setup.
+  > Because a hundred and thirty of every eleven thirty was never yours.
+
+## 15. "3 things I'd never do as a bookkeeper"
+- **Adapted from:** "Things I'd never do as a CPA" listicle
+- **Length:** 33 s · **CTA:** Comment 1, 2 or 3
+- **Files:** `short-15-never-do/metarithmika-short-15-never-do.mp4`, `short-15-never-do/thumbnail-vertical.jpg`
+- **Voice-over:**
+  > Three things I'd never do as a bookkeeper. Number three is the one most people miss.
+  > One: pay cash without getting a receipt.
+  > No receipt, no proof. And no proof can cost you the deduction.
+  > Two: ignore a CRA instalment reminder.
+  > If you owe more than three thousand dollars this year, and in one of the last two, the CRA expects quarterly instalments. Skip them, and interest builds.
+  > Three: let an unpaid invoice sit for sixty days.
+  > The older an invoice gets, the harder it is to collect. Follow up at thirty.
+  > Which one are you guilty of? Comment one, two, or three.
+  > And follow for more things bookkeepers never do.

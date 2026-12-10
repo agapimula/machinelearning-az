@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#111A22;font-family:"Inter",sans-serif;color:#E9E6DE}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene.plain{background:radial-gradient(ellipse 80% 45% at 50% 30%,#1d2a36 0%,#111A22 70%)}
+.vw{position:absolute;inset:0}
+.vw video{width:1080px;height:1920px;object-fit:cover;display:block}
+.bandline{position:absolute;left:0;right:0;top:848px;height:6px;background:#D9B86F}
+.shade{position:absolute;left:0;right:0;top:848px;bottom:0;background:linear-gradient(180deg,rgba(17,26,34,.92),rgba(17,26,34,.75) 60%,rgba(17,26,34,.9))}
+.content{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;padding:200px 90px 680px;gap:36px;text-align:center}
+.panel{position:absolute;left:70px;right:70px;top:880px;height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center}
+.onband{position:absolute;left:0;right:0;top:240px;height:608px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:600}
+.gold{color:#EFD397}.red{color:#F0A08A}.mute{color:#A9B2BA}
+.h{font-size:76px;line-height:1.1;margin:0;max-width:920px}
+.h2{font-size:58px;line-height:1.15;margin:0;max-width:920px}
+.badge{display:inline-flex;align-items:center;gap:14px;background:#D9B86F;color:#111A22;font-size:30px;font-weight:800;letter-spacing:5px;padding:14px 28px;border-radius:999px}
+.kicker{position:absolute;top:120px;left:0;right:0;display:flex;justify-content:center}
+.stamp{position:absolute;left:50%;top:50%;width:420px;margin-left:-210px;margin-top:-110px;height:220px;border:12px solid;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:110px;letter-spacing:6px;line-height:1;background:rgba(17,26,34,.55);transform:rotate(-8deg)}
+.stamp small{font-size:30px;letter-spacing:4px;margin-top:8px}
+.stamp.yes{border-color:#7FCB8E;color:#9BE0A8}.stamp.no{border-color:#C2492E;color:#F0A08A}.stamp.half{border-color:#D9B86F;color:#EFD397}
+.chip{background:#19232C;border:2px solid #D9B86F;color:#EFD397;font-size:36px;font-weight:700;padding:18px 30px;border-radius:999px}
+.chip.bad{border-color:#C2492E;color:#F0A08A;background:#2a1f1c}
+.chips{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.card{background:#19232C;border:1px solid #2c3a47;border-radius:26px;padding:28px 34px}
+.paper{background:#F7F6F2;color:#111A22;border-radius:24px;padding:28px 36px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.num{font-variant-numeric:tabular-nums}
+#caps{position:absolute;left:90px;right:150px;top:1300px;height:170px;z-index:90}
+.cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:58px;font-weight:800;line-height:1.15;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.7);opacity:0}
+.cta{display:flex;flex-direction:column;align-items:center;gap:34px}
+.bubble{position:relative;background:#F7F6F2;color:#111A22;border-radius:36px;padding:34px 56px;display:flex;align-items:center;gap:30px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.bubble:after{content:"";position:absolute;left:70px;bottom:-30px;border:18px solid transparent;border-top:24px solid #F7F6F2;border-bottom:0}
+.bubble small{font-size:32px;color:#5a6470;font-weight:600}
+.bubble b{font-size:92px;font-weight:800;letter-spacing:4px;color:#8A6A23}
+.logo{width:220px;height:220px}
+.url{font-size:36px;font-weight:600;letter-spacing:2px}
+
+.big{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.big span{font-size:200px;font-weight:900;color:#fff;background:rgba(17,26,34,.8);border:4px solid #D9B86F;border-radius:36px;padding:10px 50px}
+.bar{display:flex;width:920px;height:170px;border-radius:24px;overflow:hidden;font-size:52px;font-weight:900}
+.bar small{display:block;font-size:26px;font-weight:700;letter-spacing:2px}
+.bar .y{flex:1000;background:#D9B86F;color:#111A22;display:flex;flex-direction:column;justify-content:center;padding-left:34px}
+.bar .n{flex:430;background:#C2492E;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.acct{width:780px;height:300px;border-radius:30px;background:linear-gradient(135deg,#D9B86F,#8A6A23);color:#111A22;padding:40px;display:flex;flex-direction:column;justify-content:space-between;text-align:left}
+.acct span{font-size:28px;font-weight:800;letter-spacing:4px}.acct b{font-size:130px;font-weight:900}
+.due{font-size:48px;font-weight:700}
+.two{display:flex;align-items:center;gap:24px}
+.ac2{width:340px;height:220px;border-radius:26px;background:#19232C;border:2px solid #2c3a47;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}
+.ac2 span{font-size:26px;font-weight:800;letter-spacing:3px;color:#A9B2BA}.ac2 b{font-size:70px;font-weight:900}
+.ac2.sv{border-color:#D9B86F}.ac2.sv b{color:#EFD397}
+.mv{background:#C2492E;color:#fff;font-size:38px;font-weight:900;padding:14px 18px;border-radius:14px}
+.ok{font-size:46px;font-weight:700}
+</style></head><body>
+<div id="root" data-composition-id="short-14-hst-trust" data-start="0" data-duration="31.07" data-width="1080" data-height="1920">
+<audio id="vo" src="narration.wav" data-start="0" data-duration="31.018" data-track-index="0" data-volume="1"></audio>
+<div class="vw" id="vw1" style="z-index:1"><video id="v1" src="broll/s1.mp4" data-start="0" data-duration="6.22" data-track-index="5" muted playsinline></video></div>
+<div id="s1" class="scene clip" data-start="0" data-duration="6.22" data-track-index="1" style="z-index:2"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="big"><span class="num" id="amt">$1,130</span></div></div>
+<div class="panel"><div class="bar" id="bar"><div class="y" id="by">$1,000 <small>yours</small></div><div class="n" id="bn">$130 <small>never yours</small></div></div></div></div>
+<div class="vw" id="vw2" style="z-index:3;opacity:0"><video id="v2" src="broll/s2.mp4" data-start="5.82" data-duration="4.22" data-track-index="4" muted playsinline></video></div>
+<div id="s2" class="scene clip" data-start="5.82" data-duration="4.22" data-track-index="2" style="z-index:4;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="stamp half" id="tr" style="width:560px;margin-left:-280px;font-size:84px">IN TRUST<small>HST &middot; 13% IN ONTARIO</small></div></div>
+<div class="panel"><div class="h2 serif" id="p2">You collect it <span class="gold">for the government</span></div></div></div>
+<div id="s3" class="scene clip plain" data-start="9.64" data-duration="6.28" data-track-index="1" style="z-index:6;opacity:0"><div class="content">
+<div class="badge" id="b3" style="background:#C2492E;color:#fff">THE TRAP</div>
+<div class="acct" id="ac"><span>CHEQUING &middot; AVAILABLE</span><b class="num" id="bal">$1,130</b></div>
+<div class="due" id="due">HST return due &rarr; <span class="red" id="gone">cash is gone</span></div></div></div>
+<div id="s4" class="scene clip plain" data-start="15.52" data-duration="9.37" data-track-index="2" style="z-index:8;opacity:0"><div class="content">
+<div class="badge" id="b4">THE FIX</div>
+<div class="two"><div class="ac2" id="op"><span>OPERATING</span><b>$1,000</b></div>
+<div class="mv" id="mv">$130</div>
+<div class="ac2 sv" id="sv"><span>HST SAVINGS</span><b class="num" id="svb">$130</b></div></div>
+<div class="chips"><span class="chip" id="k1">Same day</span><span class="chip bad" id="k2">Don&rsquo;t touch it</span></div>
+<div class="ok" id="okk">Return due? <span class="gold">The money is waiting.</span></div></div></div>
+<div class="vw" id="vw5" style="z-index:9;opacity:0"><video id="v5" src="broll/s5.mp4" data-start="24.49" data-duration="6.58" data-track-index="5" muted playsinline></video></div>
+<div id="s5" class="scene clip" data-start="24.49" data-duration="6.58" data-track-index="1" style="z-index:10;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="content"><div class="cta">
+<div class="bubble" id="bub"><small>Comment</small><b>TRUST</b></div>
+<div style="font-size:40px;font-weight:600;max-width:880px" id="ctal">We&rsquo;ll send you <span class="gold">the setup</span></div>
+<h2 class="h serif" id="ctah" style="font-size:60px">$130 of every $1,130 <span class="gold">was never yours.</span></h2>
+<img class="logo" id="ctalogo" src="logo.png" alt="Metarithmika logo"><div class="url" id="ctaurl">metarithmika.ca</div></div></div></div>
+<div id="caps" class="clip" data-start="0" data-duration="31.07" data-track-index="3">
+<div class="cap" id="c0">When a client pays</div>
+<div class="cap" id="c1">you eleven hundred and</div>
+<div class="cap" id="c2">thirty dollars in Ontario,</div>
+<div class="cap" id="c3">a hundred and thirty</div>
+<div class="cap" id="c4">of it was never</div>
+<div class="cap" id="c5">yours.</div>
+<div class="cap" id="c6">That&#x27;s HST.</div>
+<div class="cap" id="c7">You collect it for</div>
+<div class="cap" id="c8">the government,</div>
+<div class="cap" id="c9">and you hold it</div>
+<div class="cap" id="c10">in trust.</div>
+<div class="cap" id="c11">The trap?</div>
+<div class="cap" id="c12">It sits in your</div>
+<div class="cap" id="c13">account,</div>
+<div class="cap" id="c14">looking like money you</div>
+<div class="cap" id="c15">can spend.</div>
+<div class="cap" id="c16">Then the return is</div>
+<div class="cap" id="c17">due,</div>
+<div class="cap" id="c18">and the cash is</div>
+<div class="cap" id="c19">gone.</div>
+<div class="cap" id="c20">The fix:</div>
+<div class="cap" id="c21">every time you get</div>
+<div class="cap" id="c22">paid,</div>
+<div class="cap" id="c23">move the HST into</div>
+<div class="cap" id="c24">a separate savings account.</div>
+<div class="cap" id="c25">Same day.</div>
+<div class="cap" id="c26">Don&#x27;t touch it.</div>
+<div class="cap" id="c27">When the return is</div>
+<div class="cap" id="c28">due,</div>
+<div class="cap" id="c29">the money is already</div>
+<div class="cap" id="c30">waiting.</div>
+<div class="cap" id="c31">Comment TRUST,</div>
+<div class="cap" id="c32">and we&#x27;ll send you</div>
+<div class="cap" id="c33">the setup.</div>
+<div class="cap" id="c34">Because a hundred and</div>
+<div class="cap" id="c35">thirty of every eleven</div>
+<div class="cap" id="c36">thirty was never yours.</div>
+</div>
+</div>
+<script src="gsap.min.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},5.82);tl.fromTo("#vw2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},5.82);tl.fromTo("#s3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},9.64);tl.fromTo("#s4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},15.52);tl.fromTo("#s5",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},24.49);tl.fromTo("#vw5",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},24.49);
+
+tl.from("#amt",{opacity:0,scale:1.6,duration:0.5,ease:"power4.out"},0.1);
+tl.from("#bar",{opacity:0,y:40,duration:0.5,ease:"expo.out"},2.168);
+tl.from("#bn",{xPercent:100,opacity:0,duration:0.6,ease:"power3.out"},3.55);
+tl.to("#bn",{scale:1.08,duration:0.25,yoyo:true,repeat:3,ease:"sine.inOut"},4.931);
+tl.fromTo("#tr",{opacity:0,scale:2.4},{opacity:1,scale:1,duration:0.35,ease:"power4.in",immediateRender:false},7.623);
+tl.from("#p2",{opacity:0,y:30,duration:0.5,ease:"power3.out"},6.378);
+tl.from("#b3",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},9.841);
+tl.from("#ac",{opacity:0,y:60,duration:0.6,ease:"expo.out"},10.603);
+tl.to("#ac",{boxShadow:"0 0 80px rgba(217,184,111,.6)",duration:0.5,yoyo:true,repeat:1},11.669);
+tl.from("#due",{opacity:0,y:30,duration:0.4,ease:"power2.out"},13.149);
+tl.fromTo("#bal",{textContent:1130},{textContent:0,immediateRender:false,duration:0.9,ease:"power2.in",snap:{textContent:1},modifiers:{textContent:v=>"$"+Math.round(v).toLocaleString("en-CA")}},13.956);
+tl.to("#ac",{background:"linear-gradient(135deg,#8a3322,#3a201a)",color:"#FBE4DC",duration:0.5},14.302);
+tl.from("#b4",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},15.716);
+tl.from("#op, #sv",{opacity:0,y:50,duration:0.5,stagger:0.15,ease:"expo.out"},16.379);
+tl.from("#mv",{opacity:0,x:-170,duration:0.7,ease:"power2.inOut"},18.148);
+tl.from("#k1",{opacity:0,scale:0.6,duration:0.4,ease:"back.out(2)"},20.4);
+tl.from("#k2",{opacity:0,scale:0.6,duration:0.4,ease:"back.out(2)"},20.991);
+tl.from("#okk",{opacity:0,y:30,duration:0.5,ease:"power3.out"},21.975);
+tl.from("#bub",{opacity:0,scale:0.6,y:40,duration:0.6,ease:"back.out(1.8)"},24.693);
+tl.to("#bub",{scale:1.06,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},24.693+0.7);
+tl.from("#ctal",{opacity:0,y:30,duration:0.5,ease:"power2.out"},24.693+0.4);
+tl.from("#ctah",{opacity:0,y:40,duration:0.6,ease:"power3.out"},26.994);
+tl.from("#ctalogo, #ctaurl",{opacity:0,y:30,duration:0.5,stagger:0.12,ease:"power2.out"},26.994+0.3);
+const CAPS = [[0.234, 1.164], [1.164, 2.3], [2.3, 3.643], [3.643, 4.675], [4.675, 5.45], [5.45, 5.76], [6.022, 6.597], [6.597, 7.539], [7.539, 8.324], [8.324, 9.108], [9.108, 9.579], [9.841, 10.269], [10.269, 10.984], [10.984, 11.364], [11.364, 12.412], [12.412, 12.888], [13.149, 14.137], [14.137, 14.357], [14.357, 15.18], [15.18, 15.455], [15.716, 16.188], [16.188, 17.249], [17.249, 17.544], [17.544, 18.546], [18.546, 20.138], [20.4, 20.892], [20.892, 21.713], [21.975, 22.859], [22.859, 23.056], [23.056, 24.038], [24.038, 24.431], [24.693, 25.373], [25.373, 26.247], [26.247, 26.732], [26.994, 28.103], [28.103, 29.264], [29.264, 30.478]];
+CAPS.forEach(([a,b],n)=>{ tl.fromTo("#c"+n,{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.1,ease:"power2.out",immediateRender:false},a);
+  tl.to("#c"+n,{opacity:0,duration:0.06,ease:"none"},Math.max(a+0.12,b-0.04)); });
+window.__timelines["short-14-hst-trust"] = tl;
+</script></body></html>

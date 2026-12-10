@@ -1,0 +1,150 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#111A22;font-family:"Inter",sans-serif;color:#E9E6DE}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene.plain{background:radial-gradient(ellipse 80% 45% at 50% 30%,#1d2a36 0%,#111A22 70%)}
+.vw{position:absolute;inset:0}
+.vw video{width:1080px;height:1920px;object-fit:cover;display:block}
+.bandline{position:absolute;left:0;right:0;top:848px;height:6px;background:#D9B86F}
+.shade{position:absolute;left:0;right:0;top:848px;bottom:0;background:linear-gradient(180deg,rgba(17,26,34,.92),rgba(17,26,34,.75) 60%,rgba(17,26,34,.9))}
+.content{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;padding:200px 90px 680px;gap:36px;text-align:center}
+.panel{position:absolute;left:70px;right:70px;top:880px;height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center}
+.onband{position:absolute;left:0;right:0;top:240px;height:608px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:600}
+.gold{color:#EFD397}.red{color:#F0A08A}.mute{color:#A9B2BA}
+.h{font-size:76px;line-height:1.1;margin:0;max-width:920px}
+.h2{font-size:58px;line-height:1.15;margin:0;max-width:920px}
+.badge{display:inline-flex;align-items:center;gap:14px;background:#D9B86F;color:#111A22;font-size:30px;font-weight:800;letter-spacing:5px;padding:14px 28px;border-radius:999px}
+.kicker{position:absolute;top:120px;left:0;right:0;display:flex;justify-content:center}
+.stamp{position:absolute;left:50%;top:50%;width:420px;margin-left:-210px;margin-top:-110px;height:220px;border:12px solid;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:110px;letter-spacing:6px;line-height:1;background:rgba(17,26,34,.55);transform:rotate(-8deg)}
+.stamp small{font-size:30px;letter-spacing:4px;margin-top:8px}
+.stamp.yes{border-color:#7FCB8E;color:#9BE0A8}.stamp.no{border-color:#C2492E;color:#F0A08A}.stamp.half{border-color:#D9B86F;color:#EFD397}
+.chip{background:#19232C;border:2px solid #D9B86F;color:#EFD397;font-size:36px;font-weight:700;padding:18px 30px;border-radius:999px}
+.chip.bad{border-color:#C2492E;color:#F0A08A;background:#2a1f1c}
+.chips{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.card{background:#19232C;border:1px solid #2c3a47;border-radius:26px;padding:28px 34px}
+.paper{background:#F7F6F2;color:#111A22;border-radius:24px;padding:28px 36px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.num{font-variant-numeric:tabular-nums}
+#caps{position:absolute;left:90px;right:150px;top:1300px;height:170px;z-index:90}
+.cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:58px;font-weight:800;line-height:1.15;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.7);opacity:0}
+.cta{display:flex;flex-direction:column;align-items:center;gap:34px}
+.bubble{position:relative;background:#F7F6F2;color:#111A22;border-radius:36px;padding:34px 56px;display:flex;align-items:center;gap:30px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.bubble:after{content:"";position:absolute;left:70px;bottom:-30px;border:18px solid transparent;border-top:24px solid #F7F6F2;border-bottom:0}
+.bubble small{font-size:32px;color:#5a6470;font-weight:600}
+.bubble b{font-size:92px;font-weight:800;letter-spacing:4px;color:#8A6A23}
+.logo{width:220px;height:220px}
+.url{font-size:36px;font-weight:600;letter-spacing:2px}
+
+.ttl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:88px;line-height:1.1;color:#fff}
+.ttl > div{background:rgba(17,26,34,.84);border:3px solid #D9B86F;border-radius:32px;padding:30px 50px}
+.lst{display:flex;flex-direction:column;gap:18px;width:860px}
+.li{position:relative;display:flex;align-items:center;gap:24px;background:#19232C;border:2px solid #2c3a47;border-radius:20px;padding:18px 26px}
+.li b{width:64px;height:64px;border-radius:50%;background:#D9B86F;color:#111A22;font-size:36px;display:flex;align-items:center;justify-content:center}
+.li i{flex:1;height:22px;border-radius:11px;background:#2c3a47}
+.li.hot{border-color:#C2492E}.li.hot b{background:#C2492E;color:#fff}
+.li em{position:absolute;right:24px;font-style:normal;font-size:28px;font-weight:800;color:#F0A08A;background:#19232C;padding:4px 10px}
+.rulec{position:absolute;inset:40px 60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:rgba(17,26,34,.86);border-radius:28px;font-size:44px;font-weight:600;text-align:center}
+.rulec b{color:#EFD397}.rulec .pl,.rulec .ar{font-size:40px;color:#D9B86F;font-weight:900}
+.aging{position:absolute;inset:60px 60px;background:rgba(17,26,34,.88);border-radius:28px;padding:50px 50px;display:flex;flex-direction:column;justify-content:center;gap:26px}
+.ax{display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#A9B2BA}
+.trk{position:relative;height:48px;border-radius:24px;background:#2c3a47}
+.fill{position:absolute;left:0;top:0;bottom:0;width:100%;border-radius:24px;background:linear-gradient(90deg,#D9B86F,#C2492E);transform-origin:left center;transform:scaleX(0.67)}
+.flag{position:absolute;left:33%;top:-74px;transform:translateX(-50%);background:#D9B86F;color:#111A22;font-size:28px;font-weight:900;padding:8px 16px;border-radius:12px;white-space:nowrap}
+.lbl{font-size:38px;font-weight:800;color:#F0A08A;text-align:right}
+</style></head><body>
+<div id="root" data-composition-id="short-15-never-do" data-start="0" data-duration="33.52" data-width="1080" data-height="1920">
+<audio id="vo" src="narration.wav" data-start="0" data-duration="33.471" data-track-index="0" data-volume="1"></audio>
+<div class="vw" id="vw1" style="z-index:1"><video id="v1" src="broll/s1.mp4" data-start="0" data-duration="4.8" data-track-index="5" muted playsinline></video></div>
+<div id="s1" class="scene clip" data-start="0" data-duration="4.8" data-track-index="1" style="z-index:2"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="ttl"><div id="tt">3 things I&rsquo;d <span class="red">never</span> do<br>as a bookkeeper</div></div></div>
+<div class="panel"><div class="lst"><div class="li" id="i1"><b>1</b><i></i></div><div class="li" id="i2"><b>2</b><i></i></div><div class="li hot" id="i3"><b>3</b><i></i><em>most people miss this</em></div></div></div></div>
+<div class="vw" id="vw2" style="z-index:3;opacity:0"><video id="v2" src="broll/s2.mp4" data-start="4.4" data-duration="6.06" data-track-index="4" muted playsinline></video></div>
+<div id="s2" class="scene clip" data-start="4.4" data-duration="6.06" data-track-index="2" style="z-index:4;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="kicker"><div class="badge">NEVER #1</div></div>
+<div class="onband"><div class="stamp no" id="sp1" style="width:520px;margin-left:-260px;font-size:84px">NO PROOF<small>NO RECEIPT</small></div></div>
+<div class="panel"><div class="h2 serif" id="p1">Pay cash <span class="red">without a receipt</span></div></div></div>
+<div class="vw" id="vw3" style="z-index:5;opacity:0"><video id="v3" src="broll/s3.mp4" data-start="10.06" data-duration="10.95" data-track-index="5" muted playsinline></video></div>
+<div id="s3" class="scene clip" data-start="10.06" data-duration="10.95" data-track-index="1" style="z-index:6;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="kicker"><div class="badge">NEVER #2</div></div>
+<div class="onband"><div class="rulec" id="rc"><div>Owe <b>&gt; $3,000</b> this year</div><div class="pl">+</div><div>in 1 of the last 2 years</div><div class="ar">=</div><div class="gold" style="font-weight:900">Quarterly instalments</div></div></div>
+<div class="panel"><div class="h2 serif" id="p2">Ignore a CRA <span class="red">instalment reminder</span></div><div class="chip bad" id="ib">Skip them &rarr; interest builds</div></div></div>
+<div class="vw" id="vw4" style="z-index:7;opacity:0"><video id="v4" src="broll/s4.mp4" data-start="20.61" data-duration="7.22" data-track-index="4" muted playsinline></video></div>
+<div id="s4" class="scene clip" data-start="20.61" data-duration="7.22" data-track-index="2" style="z-index:8;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="kicker"><div class="badge">NEVER #3</div></div>
+<div class="onband"><div class="aging" id="ag"><div class="ax"><span>0</span><span>30</span><span>60</span><span>90 days</span></div><div class="trk"><div class="fill" id="fl"></div><div class="flag" id="fg">Follow up here</div></div><div class="lbl" id="lb">Harder to collect &rarr;</div></div></div>
+<div class="panel"><div class="h2 serif" id="p3">Let an unpaid invoice <span class="red">sit 60 days</span></div></div></div>
+<div id="s5" class="scene clip plain" data-start="27.43" data-duration="6.09" data-track-index="1" style="z-index:10;opacity:0"><div class="content"><div class="cta">
+<div class="bubble" id="bub"><small>Comment</small><b>1, 2 or 3</b></div>
+<div style="font-size:40px;font-weight:600;max-width:880px" id="ctal">Which one are you <span class="gold">guilty of?</span></div>
+<h2 class="h serif" id="ctah" style="font-size:60px">Follow for more things <span class="gold">bookkeepers never do</span></h2>
+<img class="logo" id="ctalogo" src="logo.png" alt="Metarithmika logo"><div class="url" id="ctaurl">metarithmika.ca</div></div></div></div>
+<div id="caps" class="clip" data-start="0" data-duration="33.52" data-track-index="3">
+<div class="cap" id="c0">Three things I&#x27;d never</div>
+<div class="cap" id="c1">do as a bookkeeper.</div>
+<div class="cap" id="c2">Number three is the</div>
+<div class="cap" id="c3">one most people miss.</div>
+<div class="cap" id="c4">One:</div>
+<div class="cap" id="c5">pay cash without getting</div>
+<div class="cap" id="c6">a receipt.</div>
+<div class="cap" id="c7">No receipt,</div>
+<div class="cap" id="c8">no proof.</div>
+<div class="cap" id="c9">And no proof can</div>
+<div class="cap" id="c10">cost you the deduction.</div>
+<div class="cap" id="c11">Two:</div>
+<div class="cap" id="c12">ignore a CRA instalment</div>
+<div class="cap" id="c13">reminder.</div>
+<div class="cap" id="c14">If you owe more</div>
+<div class="cap" id="c15">than three thousand dollars</div>
+<div class="cap" id="c16">this year,</div>
+<div class="cap" id="c17">and in one of</div>
+<div class="cap" id="c18">the last two,</div>
+<div class="cap" id="c19">the CRA expects quarterly</div>
+<div class="cap" id="c20">instalments.</div>
+<div class="cap" id="c21">Skip them,</div>
+<div class="cap" id="c22">and interest builds.</div>
+<div class="cap" id="c23">Three:</div>
+<div class="cap" id="c24">let an unpaid invoice</div>
+<div class="cap" id="c25">sit for sixty days.</div>
+<div class="cap" id="c26">The older an invoice</div>
+<div class="cap" id="c27">gets,</div>
+<div class="cap" id="c28">the harder it is</div>
+<div class="cap" id="c29">to collect.</div>
+<div class="cap" id="c30">Follow up at thirty.</div>
+<div class="cap" id="c31">Which one are you</div>
+<div class="cap" id="c32">guilty of?</div>
+<div class="cap" id="c33">Comment one,</div>
+<div class="cap" id="c34">two,</div>
+<div class="cap" id="c35">or three.</div>
+<div class="cap" id="c36">And follow for more</div>
+<div class="cap" id="c37">things bookkeepers never do.</div>
+</div>
+</div>
+<script src="gsap.min.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},4.4);tl.fromTo("#vw2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},4.4);tl.fromTo("#s3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},10.06);tl.fromTo("#vw3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},10.06);tl.fromTo("#s4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},20.61);tl.fromTo("#vw4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},20.61);tl.fromTo("#s5",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},27.43);
+
+tl.from("#tt",{opacity:0,y:40,scale:1.1,duration:0.5,ease:"power4.out"},0.1);
+tl.from(".li",{opacity:0,x:-80,duration:0.4,stagger:0.18,ease:"expo.out"},1.465);
+tl.fromTo("#i3",{scale:1},{scale:1.06,duration:0.25,yoyo:true,repeat:3,ease:"sine.inOut",immediateRender:false},2.901);
+tl.fromTo("#sp1",{opacity:0,scale:2.4},{opacity:1,scale:1,duration:0.35,ease:"power4.in",immediateRender:false},6.91);
+tl.from("#p1",{opacity:0,y:30,duration:0.5,ease:"power3.out"},4.804);
+tl.from("#p2",{opacity:0,y:30,duration:0.5,ease:"power3.out"},10.506);
+tl.from("#rc",{opacity:0,y:40,duration:0.5,ease:"expo.out"},12.989);
+tl.from("#rc > div",{opacity:0,y:20,duration:0.3,stagger:0.35,ease:"power2.out"},13.367);
+tl.from("#ib",{opacity:0,scale:0.6,duration:0.4,ease:"back.out(2)"},18.885);
+tl.from("#p3",{opacity:0,y:30,duration:0.5,ease:"power3.out"},21.073);
+tl.from("#ag",{opacity:0,y:40,duration:0.5,ease:"expo.out"},21.6);
+tl.fromTo("#fl",{scaleX:0},{scaleX:0.67,duration:1.4,ease:"power1.inOut",immediateRender:false},21.863);
+tl.from("#lb",{opacity:0,x:-40,duration:0.4,ease:"power2.out"},23.707);
+tl.from("#fg",{opacity:0,y:-30,duration:0.4,ease:"back.out(2)"},26.272);
+tl.from("#bub",{opacity:0,scale:0.6,y:40,duration:0.6,ease:"back.out(1.8)"},27.633);
+tl.to("#bub",{scale:1.06,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},27.633+0.7);
+tl.from("#ctal",{opacity:0,y:30,duration:0.5,ease:"power2.out"},27.633+0.4);
+tl.from("#ctah",{opacity:0,y:40,duration:0.6,ease:"power3.out"},30.523);
+tl.from("#ctalogo, #ctaurl",{opacity:0,y:30,duration:0.5,stagger:0.12,ease:"power2.out"},30.523+0.3);
+const CAPS = [[0.234, 1.348], [1.348, 2.311], [2.311, 3.273], [3.273, 4.337], [4.599, 4.815], [4.815, 6.11], [6.11, 6.649], [6.91, 7.486], [7.486, 7.956], [7.956, 8.794], [8.794, 9.997], [10.259, 10.533], [10.533, 12.11], [12.11, 12.727], [12.989, 13.771], [13.771, 15.179], [15.179, 15.7], [15.7, 16.378], [16.378, 17.055], [17.055, 18.358], [18.358, 18.984], [18.984, 19.505], [19.505, 20.548], [20.809, 21.153], [21.153, 22.356], [22.356, 23.445], [23.707, 24.725], [24.725, 24.979], [24.979, 25.793], [25.793, 26.353], [26.353, 27.371], [27.633, 28.492], [28.492, 28.998], [28.998, 29.604], [29.604, 29.806], [29.806, 30.261], [30.523, 31.496], [31.496, 32.93]];
+CAPS.forEach(([a,b],n)=>{ tl.fromTo("#c"+n,{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.1,ease:"power2.out",immediateRender:false},a);
+  tl.to("#c"+n,{opacity:0,duration:0.06,ease:"none"},Math.max(a+0.12,b-0.04)); });
+window.__timelines["short-15-never-do"] = tl;
+</script></body></html>

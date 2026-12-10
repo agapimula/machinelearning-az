@@ -1,0 +1,159 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#111A22}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#111A22;font-family:"Inter",sans-serif;color:#E9E6DE}
+.scene{position:absolute;inset:0;overflow:hidden}
+.scene.plain{background:radial-gradient(ellipse 80% 45% at 50% 30%,#1d2a36 0%,#111A22 70%)}
+.vw{position:absolute;inset:0}
+.vw video{width:1080px;height:1920px;object-fit:cover;display:block}
+.bandline{position:absolute;left:0;right:0;top:848px;height:6px;background:#D9B86F}
+.shade{position:absolute;left:0;right:0;top:848px;bottom:0;background:linear-gradient(180deg,rgba(17,26,34,.92),rgba(17,26,34,.75) 60%,rgba(17,26,34,.9))}
+.content{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;padding:200px 90px 680px;gap:36px;text-align:center}
+.panel{position:absolute;left:70px;right:70px;top:880px;height:400px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;text-align:center}
+.onband{position:absolute;left:0;right:0;top:240px;height:608px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:600}
+.gold{color:#EFD397}.red{color:#F0A08A}.mute{color:#A9B2BA}
+.h{font-size:76px;line-height:1.1;margin:0;max-width:920px}
+.h2{font-size:58px;line-height:1.15;margin:0;max-width:920px}
+.badge{display:inline-flex;align-items:center;gap:14px;background:#D9B86F;color:#111A22;font-size:30px;font-weight:800;letter-spacing:5px;padding:14px 28px;border-radius:999px}
+.kicker{position:absolute;top:120px;left:0;right:0;display:flex;justify-content:center}
+.stamp{position:absolute;left:50%;top:50%;width:420px;margin-left:-210px;margin-top:-110px;height:220px;border:12px solid;border-radius:28px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:110px;letter-spacing:6px;line-height:1;background:rgba(17,26,34,.55);transform:rotate(-8deg)}
+.stamp small{font-size:30px;letter-spacing:4px;margin-top:8px}
+.stamp.yes{border-color:#7FCB8E;color:#9BE0A8}.stamp.no{border-color:#C2492E;color:#F0A08A}.stamp.half{border-color:#D9B86F;color:#EFD397}
+.chip{background:#19232C;border:2px solid #D9B86F;color:#EFD397;font-size:36px;font-weight:700;padding:18px 30px;border-radius:999px}
+.chip.bad{border-color:#C2492E;color:#F0A08A;background:#2a1f1c}
+.chips{display:flex;gap:18px;flex-wrap:wrap;justify-content:center}
+.card{background:#19232C;border:1px solid #2c3a47;border-radius:26px;padding:28px 34px}
+.paper{background:#F7F6F2;color:#111A22;border-radius:24px;padding:28px 36px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.num{font-variant-numeric:tabular-nums}
+#caps{position:absolute;left:90px;right:150px;top:1300px;height:170px;z-index:90}
+.cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:58px;font-weight:800;line-height:1.15;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.7);opacity:0}
+.cta{display:flex;flex-direction:column;align-items:center;gap:34px}
+.bubble{position:relative;background:#F7F6F2;color:#111A22;border-radius:36px;padding:34px 56px;display:flex;align-items:center;gap:30px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.bubble:after{content:"";position:absolute;left:70px;bottom:-30px;border:18px solid transparent;border-top:24px solid #F7F6F2;border-bottom:0}
+.bubble small{font-size:32px;color:#5a6470;font-weight:600}
+.bubble b{font-size:92px;font-weight:800;letter-spacing:4px;color:#8A6A23}
+.logo{width:220px;height:220px}
+.url{font-size:36px;font-weight:600;letter-spacing:2px}
+
+.tags{position:absolute;left:0;right:0;top:36px;display:flex;justify-content:center;gap:14px}
+.tg{background:rgba(17,26,34,.85);border:2px solid #D9B86F;color:#EFD397;font-size:30px;font-weight:800;letter-spacing:2px;padding:12px 20px;border-radius:14px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:18px}
+.node{background:#19232C;border:2px solid #2c3a47;border-radius:20px;padding:18px 44px;font-size:42px;font-weight:700}
+.node.cra{background:#D9B86F;color:#111A22;border-color:#D9B86F;font-weight:900;letter-spacing:4px}
+.arr{width:6px;height:46px;background:#D9B86F;border-radius:3px}
+.rep{width:560px;text-align:left;padding:24px 34px}.rep h4{margin:0 0 6px;font-size:26px;letter-spacing:4px;color:#5a6470}
+.rr{font-size:40px;font-weight:700;padding:12px 0;border-top:2px solid #e2ddd0}
+.cal{position:absolute;left:50%;top:50%;width:300px;margin-left:-150px;margin-top:-190px;background:#F7F6F2;color:#111A22;border-radius:28px;overflow:hidden;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.cal .m{background:#C2492E;color:#fff;font-size:48px;font-weight:900;letter-spacing:8px;padding:12px}
+.cal .d{font-size:170px;font-weight:900;line-height:1.05}.cal .s{font-size:26px;font-weight:700;color:#5a6470;padding-bottom:18px}
+.match{display:flex;align-items:center;gap:26px}
+.doc{background:#F7F6F2;color:#111A22;border-radius:18px;padding:26px 28px;font-size:34px;font-weight:800;width:330px}
+.eq{font-size:64px;font-weight:900;color:#EFD397}
+.rule{display:flex;align-items:center;gap:30px;padding:34px 40px}
+.rl{display:flex;flex-direction:column;align-items:center}.rl b{font-size:84px;color:#EFD397;font-weight:900}.rl span{font-size:32px;color:#A9B2BA;font-weight:600}
+.and{font-size:30px;font-weight:900;letter-spacing:4px;color:#111A22;background:#D9B86F;border-radius:999px;padding:10px 18px}
+</style></head><body>
+<div id="root" data-composition-id="short-13-platforms-report" data-start="0" data-duration="35.07" data-width="1080" data-height="1920">
+<audio id="vo" src="narration.wav" data-start="0" data-duration="35.016" data-track-index="0" data-volume="1"></audio>
+<div class="vw" id="vw1" style="z-index:1"><video id="v1" src="broll/s1.mp4" data-start="0" data-duration="5.54" data-track-index="5" muted playsinline></video></div>
+<div id="s1" class="scene clip" data-start="0" data-duration="5.54" data-track-index="1" style="z-index:2"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="tags"><span class="tg" id="g1">SELL ONLINE</span><span class="tg" id="g2">RENT A ROOM</span><span class="tg" id="g3">DRIVE &amp; DELIVER</span></div></div>
+<div class="panel"><div class="h2 serif" id="p1">The CRA may already have <span class="gold">your numbers</span></div></div></div>
+<div id="s2" class="scene clip plain" data-start="5.14" data-duration="7.6" data-track-index="2" style="z-index:4;opacity:0"><div class="content">
+<div class="badge" id="b2">SINCE 2024 &middot; EVERY YEAR</div>
+<div class="flow"><div class="node" id="nd1">Platform</div><div class="arr" id="ar1"></div>
+<div class="paper rep" id="rp"><h4>SELLER REPORT</h4><div class="rr" id="r1">Name</div><div class="rr" id="r2">Address</div><div class="rr" id="r3">Earnings</div></div>
+<div class="arr" id="ar2"></div><div class="node cra" id="nd2">CRA</div></div></div></div>
+<div class="vw" id="vw3" style="z-index:5;opacity:0"><video id="v3" src="broll/s3.mp4" data-start="12.34" data-duration="7.48" data-track-index="5" muted playsinline></video></div>
+<div id="s3" class="scene clip" data-start="12.34" data-duration="7.48" data-track-index="1" style="z-index:6;opacity:0"><div class="bandline"></div><div class="shade"></div><div class="onband"><div class="cal" id="cal"><div class="m">JAN</div><div class="d">31</div><div class="s">platforms report</div></div></div>
+<div class="panel"><div class="match"><div class="doc" id="dA">Platform report</div><div class="eq" id="eq">=?</div><div class="doc" id="dB">Your tax return</div></div>
+<div class="h2 serif" id="p3" style="font-size:50px">Missing income <span class="red">can be matched</span></div></div></div>
+<div id="s4" class="scene clip plain" data-start="19.42" data-duration="8.71" data-track-index="2" style="z-index:8;opacity:0"><div class="content">
+<div class="badge" id="b4">WHO MAY BE EXCLUDED</div>
+<div class="card rule" id="ru"><div class="rl" id="rl1"><b>&lt; 30</b><span>sales of goods</span></div><div class="and">AND</div><div class="rl" id="rl2"><b>&le; $2,800</b><span>in a year</span></div></div>
+<div class="chip" id="ev">Everyone else: keep records &amp; report it all</div></div></div>
+<div id="s5" class="scene clip plain" data-start="27.73" data-duration="7.34" data-track-index="1" style="z-index:10;opacity:0"><div class="content"><div class="cta">
+<div class="bubble" id="bub"><small>Comment</small><b>PLATFORM</b></div>
+<div style="font-size:40px;font-weight:600;max-width:880px" id="ctal">We&rsquo;ll tell you <span class="gold">what to track</span></div>
+<h2 class="h serif" id="ctah" style="font-size:60px">The CRA already knows. <span class="gold">Make sure your books do too.</span></h2>
+<img class="logo" id="ctalogo" src="logo.png" alt="Metarithmika logo"><div class="url" id="ctaurl">metarithmika.ca</div></div></div></div>
+<div id="caps" class="clip" data-start="0" data-duration="35.07" data-track-index="3">
+<div class="cap" id="c0">Sell on Etsy,</div>
+<div class="cap" id="c1">rent on Airbnb,</div>
+<div class="cap" id="c2">or drive for Uber?</div>
+<div class="cap" id="c3">The CRA may already</div>
+<div class="cap" id="c4">have your numbers.</div>
+<div class="cap" id="c5">Since twenty twenty-four,</div>
+<div class="cap" id="c6">digital platforms report their</div>
+<div class="cap" id="c7">sellers to the CRA</div>
+<div class="cap" id="c8">every year.</div>
+<div class="cap" id="c9">Your name,</div>
+<div class="cap" id="c10">your address,</div>
+<div class="cap" id="c11">and how much you</div>
+<div class="cap" id="c12">earned.</div>
+<div class="cap" id="c13">The deadline for platforms</div>
+<div class="cap" id="c14">is January thirty-first.</div>
+<div class="cap" id="c15">So if that income</div>
+<div class="cap" id="c16">isn&#x27;t on your tax</div>
+<div class="cap" id="c17">return,</div>
+<div class="cap" id="c18">the CRA can match</div>
+<div class="cap" id="c19">it.</div>
+<div class="cap" id="c20">Very small sellers can</div>
+<div class="cap" id="c21">be excluded:</div>
+<div class="cap" id="c22">under thirty sales of</div>
+<div class="cap" id="c23">goods,</div>
+<div class="cap" id="c24">and twenty-eight hundred dollars</div>
+<div class="cap" id="c25">or less.</div>
+<div class="cap" id="c26">Everyone else:</div>
+<div class="cap" id="c27">keep your own records,</div>
+<div class="cap" id="c28">and report all of</div>
+<div class="cap" id="c29">it.</div>
+<div class="cap" id="c30">Selling on a platform?</div>
+<div class="cap" id="c31">Comment PLATFORM,</div>
+<div class="cap" id="c32">and we&#x27;ll tell you</div>
+<div class="cap" id="c33">what to track.</div>
+<div class="cap" id="c34">Because the CRA already</div>
+<div class="cap" id="c35">knows.</div>
+<div class="cap" id="c36">Make sure your books</div>
+<div class="cap" id="c37">do too.</div>
+</div>
+</div>
+<script src="gsap.min.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#s2",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},5.14);tl.fromTo("#s3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},12.34);tl.fromTo("#vw3",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},12.34);tl.fromTo("#s4",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},19.42);tl.fromTo("#s5",{opacity:0},{opacity:1,duration:0.4,ease:"power1.inOut"},27.73);
+
+tl.from(".tg",{opacity:0,y:-40,scale:0.8,duration:0.4,stagger:1.47,ease:"back.out(2)"},0.15);
+tl.from("#p1",{opacity:0,y:40,duration:0.6,ease:"power3.out"},3.14);
+tl.from("#b2",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},5.339);
+tl.from("#nd1",{opacity:0,x:-60,duration:0.5,ease:"expo.out"},6.239);
+tl.from("#ar1",{scaleY:0,transformOrigin:"top",duration:0.4,ease:"power2.out"},7.363);
+tl.from("#rp",{opacity:0,y:40,duration:0.5,ease:"expo.out"},8.038);
+tl.from("#ar2",{scaleY:0,transformOrigin:"top",duration:0.4,ease:"power2.out"},9.162);
+tl.from("#nd2",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},9.612);
+tl.from("#r1",{opacity:0,x:-40,duration:0.3},10.208);
+tl.from("#r2",{opacity:0,x:-40,duration:0.3},10.752);
+tl.from("#r3",{opacity:0,x:-40,duration:0.3},11.449);
+tl.from("#cal",{opacity:0,y:-80,rotation:-10,duration:0.6,ease:"back.out(1.6)"},12.823);
+tl.from("#dA",{opacity:0,x:-80,duration:0.5,ease:"expo.out"},15.641);
+tl.from("#dB",{opacity:0,x:80,duration:0.5,ease:"expo.out"},16.385);
+tl.from("#eq",{opacity:0,scale:0.3,duration:0.4,ease:"back.out(2.5)"},17.315);
+tl.from("#p3",{opacity:0,y:30,duration:0.5,ease:"power3.out"},17.874);
+tl.from("#b4",{opacity:0,scale:0.6,duration:0.5,ease:"back.out(2)"},19.623);
+tl.from("#ru",{opacity:0,y:60,duration:0.5,ease:"expo.out"},20.373);
+tl.from("#rl1",{opacity:0,scale:0.7,duration:0.4,ease:"back.out(2)"},21.372);
+tl.from("#rl2",{opacity:0,scale:0.7,duration:0.4,ease:"back.out(2)"},22.871);
+tl.from("#ev",{opacity:0,y:40,duration:0.5,ease:"power3.out"},24.882);
+tl.from("#bub",{opacity:0,scale:0.6,y:40,duration:0.6,ease:"back.out(1.8)"},27.935);
+tl.to("#bub",{scale:1.06,duration:0.3,yoyo:true,repeat:3,ease:"sine.inOut"},27.935+0.7);
+tl.from("#ctal",{opacity:0,y:30,duration:0.5,ease:"power2.out"},27.935+0.4);
+tl.from("#ctah",{opacity:0,y:40,duration:0.6,ease:"power3.out"},31.408);
+tl.from("#ctalogo, #ctaurl",{opacity:0,y:30,duration:0.5,stagger:0.12,ease:"power2.out"},31.408+0.3);
+const CAPS = [[0.234, 0.993], [0.993, 1.868], [1.868, 2.919], [2.919, 4.027], [4.027, 5.078], [5.339, 6.678], [6.678, 8.284], [8.284, 9.248], [9.248, 9.837], [10.099, 10.572], [10.572, 11.188], [11.188, 11.946], [11.946, 12.277], [12.539, 14.016], [14.016, 15.379], [15.641, 16.678], [16.678, 17.715], [17.715, 18.142], [18.142, 19.179], [19.179, 19.362], [19.623, 20.711], [20.711, 21.305], [21.305, 22.344], [22.344, 22.641], [22.641, 24.224], [24.224, 24.62], [24.882, 25.58], [25.58, 26.676], [26.676, 27.523], [27.523, 27.673], [27.935, 28.93], [28.93, 29.699], [29.699, 30.514], [30.514, 31.147], [31.408, 32.668], [32.668, 32.996], [32.996, 34.092], [34.092, 34.475]];
+CAPS.forEach(([a,b],n)=>{ tl.fromTo("#c"+n,{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.1,ease:"power2.out",immediateRender:false},a);
+  tl.to("#c"+n,{opacity:0,duration:0.06,ease:"none"},Math.max(a+0.12,b-0.04)); });
+window.__timelines["short-13-platforms-report"] = tl;
+</script></body></html>

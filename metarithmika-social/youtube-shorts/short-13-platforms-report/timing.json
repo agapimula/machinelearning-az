@@ -1,0 +1,59 @@
+{
+ "total": 35.016,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "Sell on Etsy, rent on Airbnb, or drive for Uber? The CRA may already have your numbers.",
+   "start": 0.234,
+   "end": 5.078
+  },
+  {
+   "i": 2,
+   "text": "Since twenty twenty-four, digital platforms report their sellers to the CRA every year.",
+   "start": 5.339,
+   "end": 9.837
+  },
+  {
+   "i": 3,
+   "text": "Your name, your address, and how much you earned.",
+   "start": 10.099,
+   "end": 12.277
+  },
+  {
+   "i": 4,
+   "text": "The deadline for platforms is January thirty-first.",
+   "start": 12.539,
+   "end": 15.379
+  },
+  {
+   "i": 5,
+   "text": "So if that income isn't on your tax return, the CRA can match it.",
+   "start": 15.641,
+   "end": 19.362
+  },
+  {
+   "i": 6,
+   "text": "Very small sellers can be excluded: under thirty sales of goods, and twenty-eight hundred dollars or less.",
+   "start": 19.623,
+   "end": 24.62
+  },
+  {
+   "i": 7,
+   "text": "Everyone else: keep your own records, and report all of it.",
+   "start": 24.882,
+   "end": 27.673
+  },
+  {
+   "i": 8,
+   "text": "Selling on a platform? Comment PLATFORM, and we'll tell you what to track.",
+   "start": 27.935,
+   "end": 31.147
+  },
+  {
+   "i": 9,
+   "text": "Because the CRA already knows. Make sure your books do too.",
+   "start": 31.408,
+   "end": 34.475
+  }
+ ]
+}

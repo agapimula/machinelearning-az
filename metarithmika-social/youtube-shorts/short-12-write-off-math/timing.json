@@ -1,0 +1,59 @@
+{
+ "total": 28.359,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "Just write it off. The most expensive sentence in small business.",
+   "start": 0.234,
+   "end": 3.349
+  },
+  {
+   "i": 2,
+   "text": "Here's the real math for an Ontario corporation on the small business rate.",
+   "start": 3.611,
+   "end": 7.322
+  },
+  {
+   "i": 3,
+   "text": "You spend one thousand dollars to save on tax.",
+   "start": 7.583,
+   "end": 10.001
+  },
+  {
+   "i": 4,
+   "text": "At twelve point two percent, your tax bill drops by one hundred and twenty-two dollars.",
+   "start": 10.263,
+   "end": 14.609
+  },
+  {
+   "i": 5,
+   "text": "So you're still out eight hundred and seventy-eight.",
+   "start": 14.87,
+   "end": 17.174
+  },
+  {
+   "i": 6,
+   "text": "A write-off is a discount, not a refund.",
+   "start": 17.436,
+   "end": 19.715
+  },
+  {
+   "i": 7,
+   "text": "Only buy it if the business actually needs it.",
+   "start": 19.977,
+   "end": 22.32
+  },
+  {
+   "i": 8,
+   "text": "Want to know your real tax rate? Comment RATE.",
+   "start": 22.582,
+   "end": 24.855
+  },
+  {
+   "i": 9,
+   "text": "Because the cheapest write-off is the one you didn't need.",
+   "start": 25.117,
+   "end": 27.818
+  }
+ ]
+}

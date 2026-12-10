@@ -1,0 +1,59 @@
+{
+ "total": 31.018,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "When a client pays you eleven hundred and thirty dollars in Ontario, a hundred and thirty of it was never yours.",
+   "start": 0.234,
+   "end": 5.76
+  },
+  {
+   "i": 2,
+   "text": "That's HST. You collect it for the government, and you hold it in trust.",
+   "start": 6.022,
+   "end": 9.579
+  },
+  {
+   "i": 3,
+   "text": "The trap? It sits in your account, looking like money you can spend.",
+   "start": 9.841,
+   "end": 12.888
+  },
+  {
+   "i": 4,
+   "text": "Then the return is due, and the cash is gone.",
+   "start": 13.149,
+   "end": 15.455
+  },
+  {
+   "i": 5,
+   "text": "The fix: every time you get paid, move the HST into a separate savings account.",
+   "start": 15.716,
+   "end": 20.138
+  },
+  {
+   "i": 6,
+   "text": "Same day. Don't touch it.",
+   "start": 20.4,
+   "end": 21.713
+  },
+  {
+   "i": 7,
+   "text": "When the return is due, the money is already waiting.",
+   "start": 21.975,
+   "end": 24.431
+  },
+  {
+   "i": 8,
+   "text": "Comment TRUST, and we'll send you the setup.",
+   "start": 24.693,
+   "end": 26.732
+  },
+  {
+   "i": 9,
+   "text": "Because a hundred and thirty of every eleven thirty was never yours.",
+   "start": 26.994,
+   "end": 30.478
+  }
+ ]
+}
