@@ -1,0 +1,156 @@
+<title>Metarithmika Lead Board</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one ledger column, summary first, then three worked sections */
+:root{
+  --ink:#17211F;--muted:#5A6661;--paper:#F4F3EE;--raised:#FFFFFF;--line:#DEDCD1;
+  --accent:#0B6B5C;--accent-soft:#E4EFEC;
+  --good:#2E7D4F;--good-soft:#E4F0E8;--warn:#9A6417;--warn-soft:#F6EBDA;--critical:#B3392C;--critical-soft:#FBEAE7;
+  --neutral-soft:#ECEBE4;
+  --font-display:'Zilla Slab',Georgia,serif;--font-body:'Public Sans',-apple-system,BlinkMacSystemFont,sans-serif;--font-mono:'IBM Plex Mono','SF Mono',Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --ink:#EDEAE2;--muted:#A8B0AB;--paper:#14201C;--raised:#1B2A25;--line:#2C3A34;--accent:#4FBFA5;--accent-soft:#1E332C;
+  --good:#6FCB94;--good-soft:#1D3226;--warn:#E0A559;--warn-soft:#362A16;--critical:#E37B6B;--critical-soft:#3A211C;--neutral-soft:#24332D;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --ink:#EDEAE2;--muted:#A8B0AB;--paper:#14201C;--raised:#1B2A25;--line:#2C3A34;--accent:#4FBFA5;--accent-soft:#1E332C;
+  --good:#6FCB94;--good-soft:#1D3226;--warn:#E0A559;--warn-soft:#362A16;--critical:#E37B6B;--critical-soft:#3A211C;--neutral-soft:#24332D;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding-block:32px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:36px}
+h1,h2{font-family:var(--font-display);font-weight:600;text-wrap:balance;margin:0}
+h1{font-size:2rem;line-height:1.15}
+h2{font-size:1.35rem}
+.eyebrow{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.lede{max-width:65ch;color:var(--muted);margin:8px 0 0}
+section{display:flex;flex-direction:column;gap:14px}
+.sub{margin:0;color:var(--muted);max-width:65ch}
+.list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;background:var(--raised);overflow:hidden}
+.row{display:grid;grid-template-columns:2.2rem 1fr auto;gap:4px 14px;padding:16px 18px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.rank{font-family:var(--font-mono);font-size:.9rem;color:var(--muted);padding-top:2px}
+.who{min-width:0}
+.name{font-weight:600}
+.meta{font-family:var(--font-mono);font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}
+.talk{grid-column:2 / 4;margin:4px 0 0;max-width:68ch}
+.talk b{font-weight:600}
+.caution{grid-column:2 / 4;margin:6px 0 0;padding:8px 12px;border-radius:6px;background:var(--warn-soft);color:var(--ink);font-size:.9rem}
+.pill{align-self:start;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.03em;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.critical{background:var(--critical-soft);color:var(--critical)}
+.warn{background:var(--warn-soft);color:var(--warn)}
+.good{background:var(--good-soft);color:var(--good)}
+.neutral{background:var(--neutral-soft);color:var(--muted)}
+.finding{display:grid;grid-template-columns:1fr;gap:6px;padding:16px 18px;border-top:1px solid var(--line)}
+.finding:first-child{border-top:0}
+.finding h3{margin:0;font-size:1rem;font-weight:600}
+.finding p{margin:0;max-width:68ch}
+.stat{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
+.note{font-size:.85rem;color:var(--muted);max-width:68ch;margin:0}
+@media (max-width:520px){.row{grid-template-columns:1.6rem 1fr}.row .pill{grid-column:2;justify-self:start}.talk,.caution{grid-column:1 / 3}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Metarithmika Inc. · Lead review · 19 Nov 2026</div>
+    <h1>Who to follow up with this week</h1>
+    <p class="lede">I checked info@metarithmika.ca (the latest 50 messages received and the latest 40 sent) and all 9 contacts in HubSpot. Nothing has been sent or changed. The list is in two parts: people who wrote to you, then leads in HubSpot.</p>
+  </header>
+
+  <section>
+    <div class="eyebrow">Part 1 · From your inbox</div>
+    <h2>People who wrote to you</h2>
+    <div class="list">
+      <div class="row">
+        <div class="rank">1</div>
+        <div class="who"><div class="name">Benjamin Richard</div><div class="meta">graceabigailanna@gmail.com · wrote 5 Nov · no reply sent</div></div>
+        <span class="pill critical">14 days unanswered</span>
+        <p class="talk">Asked about bookkeeping and accounting services, pricing, onboarding, and whether you take new clients. <b>Reply first:</b> thank them, ask what the business does and roughly how many transactions a month, and offer a 15-minute call.</p>
+        <p class="caution">Check carefully before you take this on. The sender's name and email address don't match, and the message names no business. Inquiries like this are often the start of an overpayment scam. Insist on a phone or video call before you do any work, and never accept a cheque for more than you invoiced.</p>
+      </div>
+      <div class="row">
+        <div class="rank">2</div>
+        <div class="who"><div class="name">Presley Durga</div><div class="meta">presley.durga@gmail.com · wrote 6 Nov · you replied 6 Nov</div></div>
+        <span class="pill warn">13 days quiet</span>
+        <p class="talk">Wants to wind down an Ontario not-for-profit that owes CRA $250,000, and asked about a free consultation and your fees. This is your specialty. <b>Send one short follow-up:</b> offer two call times and list the documents to bring (CRA statements, last financial statements, board minutes).</p>
+      </div>
+      <div class="row">
+        <div class="rank">3</div>
+        <div class="who"><div class="name">Olivier Plourde, T2TaxPro</div><div class="meta">info@t2taxpro.ca · intro 13 Nov · you replied 14 Nov · they wrote again 16 Nov</div></div>
+        <span class="pill good">Referral partner</span>
+        <p class="talk">A tax firm offering corporate year-end work for your clients. One referral partner can send you more clients than months of posting. <b>Next step:</b> suggest a 20-minute call to agree on referring clients to each other.</p>
+      </div>
+      <div class="row">
+        <div class="rank">4</div>
+        <div class="who"><div class="name">Clutch directory</div><div class="meta">hello@clutch.co · 19 Nov · unread</div></div>
+        <span class="pill neutral">Waiting on them</span>
+        <p class="talk">They're reviewing your profile again now that your website is live. Nothing to do yet. Once it's approved, ask two happy clients for a Clutch review, because reviews are what get you found there.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Part 2 · HubSpot</div>
+    <h2>Leads sitting in your CRM</h2>
+    <p class="sub">HubSpot has no emails, calls or notes logged for these contacts, so there's nothing to score them on. They're listed newest first, which is the only real signal HubSpot has. Every one of them is still marked "unworked".</p>
+    <div class="list">
+      <div class="row">
+        <div class="rank">1</div>
+        <div class="who"><div class="name">Sarah Rutherford</div><div class="meta">sarah.rutherford@getintrolab.com · added 18 Nov from your website</div></div>
+        <span class="pill neutral">New</span>
+        <p class="talk">Came in from a website visit two days ago and hasn't been contacted. Look up getintrolab.com first, because the name suggests a sales-intro service rather than a client. If it's a real business, reply today.</p>
+      </div>
+      <div class="row">
+        <div class="rank">2</div>
+        <div class="who"><div class="name">Ana</div><div class="meta">ana@pt.org · added 5 Nov · 1 contact logged</div></div>
+        <span class="pill neutral">2 weeks</span>
+        <p class="talk">A .org address, so possibly a not-for-profit, which is your best fit. You contacted her once on 5 Nov. Send a short follow-up that asks what's on her plate before year-end.</p>
+      </div>
+      <div class="row">
+        <div class="rank">3</div>
+        <div class="who"><div class="name">Hannah, Melotto Group</div><div class="meta">hannah.melotto@melottogroup.com · added 9 Aug</div></div>
+        <span class="pill neutral">3 months</span>
+        <p class="talk">Never contacted. Treat it as a cold lead: one short note that she visited your site in the summer, and offer year-end help.</p>
+      </div>
+      <div class="row">
+        <div class="rank">4</div>
+        <div class="who"><div class="name">Daniel, Lemay AI Strategies</div><div class="meta">daniel@lemay-ai-strategies.com · added 5 Jun</div></div>
+        <span class="pill neutral">5 months</span>
+        <p class="talk">Never contacted. Small consultancy, a good fit for monthly bookkeeping plus HST. A cold re-introduction.</p>
+      </div>
+      <div class="row">
+        <div class="rank">5</div>
+        <div class="who"><div class="name">Ella</div><div class="meta">ellafloramkt@gmail.com · added 7 Mar</div></div>
+        <span class="pill neutral">8 months</span>
+        <p class="talk">The address suggests a marketer, possibly a vendor rather than a client. Low priority.</p>
+      </div>
+    </div>
+    <p class="note">Worth cleaning up: "Design Work" (pat@aneesho.com, Jan 2025, likely a vendor), the two HubSpot sample contacts (Brian Halligan, Maria Johnson), and your own personal address, which is saved as a lead. I didn't change anything.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Part 3 · What I noticed</div>
+    <h2>Why leads aren't turning into clients</h2>
+    <div class="list">
+      <div class="finding">
+        <h3>Lots of cold email, almost no replies</h3>
+        <p>Over the last 5 days of sent mail you sent about <span class="stat">5–6</span> "Your books, off your plate" emails a day, with automatic follow-ups. The only replies I found in the last month were <span class="stat">1</span> "Unsubscribe", <span class="stat">2</span> bounces, and <span class="stat">4</span> auto-replies, two of them from a UK Member of Parliament. The lists include businesses outside Canada that are unlikely to hire an Ottawa firm.</p>
+      </div>
+      <div class="finding">
+        <h3>The email undersells you</h3>
+        <p>To Helping Hands you described Metarithmika as the outsourced finance department for not-for-profits and charities. You have 12+ years of experience, a Finance Director role at a $3.5M not-for-profit, and a national not-for-profit federation as a client. The cold email says "5+ years", addresses any kind of business, and could come from any bookkeeper. Your strongest pitch never reaches the people you email.</p>
+      </div>
+      <div class="finding">
+        <h3>Canada's anti-spam law (CASL)</h3>
+        <p>Commercial emails to Canadian addresses generally need an unsubscribe option and a mailing address. Your outreach emails have neither. Dan McClure (Blue Deer Capital) replied "Unsubscribe" on 27 Oct, so make sure he never gets another one. Check the rules with a professional; this isn't legal advice.</p>
+      </div>
+      <div class="finding">
+        <h3>Warm leads go cold while you prospect</h3>
+        <p>One direct inquiry has gone 14 days without an answer, and 6 HubSpot leads have never been contacted. A reply within a day turns many more inquiries into calls than a reply two weeks later.</p>
+      </div>
+      <div class="finding">
+        <h3>You're paying for Meta ads</h3>
+        <p>Your inbox has several Meta ads receipts this month. I haven't seen the results yet. If you export the ad report, we can check whether the ads bring in enquiries or just views.</p>
+      </div>
+    </div>
+  </section>
+</div>

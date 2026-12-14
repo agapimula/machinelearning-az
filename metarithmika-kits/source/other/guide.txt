@@ -1,0 +1,55 @@
+
+30 Claude Plugins, Sorted by the Job You Do (Honest Guide)
+Skip to content
+Get Notion free
+30 Claude Plugins, Sorted by the Job You Do (Honest Guide)
+30 Claude Plugins, Sorted by the Job You Do
+There are hundreds of Claude plugins out there, and installing a pile of them just adds noise. The smarter move is to pick by 
+your
+ actual job. Here's the list grouped into five lanes, so you grab the two or three that fit what you do, not all thirty.
+Pick your lane
+ If you write code
+Superpowers, Matt Pocock's skills, ECC, Karpathy skills, Ponytail, Agent Skills.
+ These push Claude toward senior-dev behavior, stronger engineering practices, better code, reusable coding skills. (ECC turns Claude Code into a structured engineering setup; Ponytail nudges it toward the smallest working solution; Agent Skills is a broad practical pack.)
+ If you research or need to understand something big
+Graphify, Agent Reach, Understand Anything, Last 30 Days, CareerOps, REA.
+ Tools for digging into a codebase, a topic, or the current conversation around something. (Graphify maps a codebase into a knowledge graph; Last 30 Days pulls what people are asking across Reddit/X/YouTube/HN; REA helps you understand how something works so you can build your own version, not clone it.)
+ If your projects are huge and your tokens keep running out
+gstack, Caveman, Claude Mem, Headroom, GSD, the BMAD method.
+ These help Claude handle big projects without blowing your context/usage, through memory, structure, and smarter token use.
+ For design and visuals
+UIUX Pro Max, Taste, Archify, Impeccable, PPT Master, Diagram Design.
+ Make Claude's output look designed, not default. (UIUX Pro Max brings design-system intelligence; Taste adds anti-"generic-AI" design rules; Impeccable is a polish/critique pass; PPT Master turns a doc into an editable PowerPoint.)
+ For writing and video
+Skills by Anthropic, OpenMontage, HyperFrames, Humanizer, I Have ADHD, Marketing Skills.
+ Writing help, content, and code-based video. (HyperFrames renders video from code; OpenMontage runs a topic-to-video pipeline; Humanizer cleans up AI-sounding phrasing for readability; Marketing Skills is Corey Haines's free marketing library.)
+(The creator's DM has all 30 links. The notes above cover the ones that are well-established; for any you don't recognize, see the "check the source" note below before installing.)
+The honest read before you install a pile of plugins
+Don't install all 30 — that's the mistake the reel is warning about
+The reel's own point is the right one: a stack of thirty plugins is clutter, not power, and most people grab a bunch and use none well. Pick the two or three for 
+your
+ lane, actually learn them, and add more only when you hit a specific gap. One plugin you use fully beats ten you forgot you installed.
+They're Claude Code setups, not no-code apps
+Most of these install with a single command (
+/plugin
+ or 
+npx skills add
+), which is easy, but it's still Claude Code in a terminal. Comfortable there? Quick. New to Claude Code? Get the basics running first, then add plugins; they assume you're already working in that environment.
+Check what an obscure plugin actually is before trusting it
+Important safety habit: plugins and skills run instructions (and sometimes code) inside your Claude Code. The well-known ones are fine, but anyone can publish one, so for any plugin you don't recognize, especially anything touching your files, keys, or the internet, open the repo and glance at what it does and who made it before installing. Stick to the established ones and you're on safe ground; be cautious with unfamiliar names.
+"Viral" doesn't always mean "good for you"
+A plugin trending on GitHub means people are interested, not that it fits your work. Judge each by whether it solves a problem you actually have, not by its star count. The best plugin for you is the one that fixes your real bottleneck, even if it's not the flashiest on the list.
+Extra value
+Start with the one that fixes your biggest daily friction
+Don't start by category, start by pain. What's the thing you do every day that's slow or annoying? If your UIs look generic, that's a design plugin. If you keep running out of tokens on big projects, that's a memory/context one. If writing takes forever to sound right, Humanizer. Fix the one that stings most first, feel the time saved, then expand.
+Revisit your plugins monthly
+Plugins you installed and never use are just noise, exactly what the reel's warning about. Once a month, glance at what you've got, keep what earns its place, drop what you forgot about. A lean, deliberate set beats a long list installed in a burst of enthusiasm.
+The honest read
+Real and useful, sorted smartly.
+ Grouping plugins by the job you do is the right way to choose, and many of these (ECC, Graphify, HyperFrames, Impeccable, Marketing Skills, and more) are genuinely well-established.
+Don't install all 30.
+ Pick the two or three for your lane and learn them; a pile you don't use is clutter.
+One-command install, but it's Claude Code.
+ Easy if you're set up there; learn the basics first if not.
+Check the source on anything unfamiliar
+, especially plugins that touch files or keys, and judge by fit, not "viral."

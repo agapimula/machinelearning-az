@@ -1,0 +1,131 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  :root { --ink:#111a22; --gold:#d9b86f; --gold2:#efd397; --paper:#f7f6f2; }
+  html,body { margin:0; width:1080px; height:1920px; overflow:hidden; background:transparent; font-family: "DejaVu Sans", Arial, sans-serif; }
+  body.preview { background: #2b3440; }
+  .layer { position:absolute; inset:0; }
+  .el { position:absolute; opacity:0; will-change: transform, opacity; }
+  /* top title */
+  #title { left:60px; right:60px; top:1120px; text-align:center; }
+  #title .l1 { font-size:96px; font-weight:800; color:#fff; text-shadow:0 6px 24px rgba(0,0,0,.55); letter-spacing:-1px; }
+  #title .l2 { font-size:96px; font-weight:800; color:var(--gold2); text-shadow:0 6px 24px rgba(0,0,0,.55); }
+  .card { background:rgba(17,26,34,.92); border:3px solid var(--gold); border-radius:36px; box-shadow:0 20px 60px rgba(0,0,0,.45); color:#fff; }
+  #chip { left:90px; right:90px; top:1120px; padding:34px 40px; display:flex; align-items:center; gap:30px; font-size:54px; font-weight:700; }
+  #cal { width:120px; height:130px; border-radius:20px; background:var(--paper); overflow:hidden; flex:none; text-align:center; }
+  #cal .m { background:#c0392b; color:#fff; font-size:30px; font-weight:800; padding:6px 0; }
+  #cal .d { color:var(--ink); font-size:66px; font-weight:800; line-height:92px; }
+  #prov { left:60px; right:60px; top:1060px; padding:34px; }
+  #prov h3 { margin:0 0 24px; font-size:46px; color:var(--gold2); text-align:center; }
+  #prov .grid { display:grid; grid-template-columns: repeat(5, 1fr); gap:16px; }
+  .p { font-size:44px; font-weight:800; text-align:center; padding:14px 0; border-radius:18px; background:#1f2d3a; color:#fff; opacity:0; }
+  .p.on { background:var(--gold); color:var(--ink); }
+  #tax { left:70px; right:70px; top:1150px; display:grid; grid-template-columns:1fr 1fr; gap:26px; }
+  .t { opacity:0; padding:34px 0; text-align:center; font-size:72px; font-weight:900; color:var(--ink); background:var(--gold2); border-radius:30px; box-shadow:0 14px 40px rgba(0,0,0,.4); }
+  #chart { left:80px; right:80px; top:1030px; padding:36px 40px 30px; }
+  #chart h3 { margin:0 0 20px; font-size:46px; color:var(--gold2); }
+  #bars { display:flex; align-items:flex-end; gap:16px; height:250px; border-bottom:3px solid #44515e; }
+  .b { flex:1; background:linear-gradient(180deg,var(--gold2),var(--gold)); border-radius:10px 10px 0 0; height:0; }
+  #setaside { margin-top:24px; font-size:50px; font-weight:800; display:flex; justify-content:space-between; }
+  #setaside span:last-child { color:var(--gold2); }
+  #badge { left:50%; top:1120px; width:620px; margin-left:-310px; padding:40px 30px; text-align:center; }
+  #badge .big { font-size:150px; font-weight:900; color:var(--gold2); line-height:1; }
+  #badge .small { font-size:48px; font-weight:700; margin-top:10px; }
+  /* captions */
+  #cap { left:70px; right:70px; top:1600px; text-align:center; font-size:50px; font-weight:800; color:#fff; line-height:1.25;
+         text-shadow: 0 0 10px #000, 0 4px 14px rgba(0,0,0,.9); }
+  #cap b { color:var(--gold2); }
+  /* end card */
+  #end { inset:0; background: radial-gradient(circle at 50% 35%, #1d2a36 0%, var(--ink) 70%); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; }
+  #end img { width:560px; height:560px; }
+  #end .kit { font-size:66px; font-weight:800; margin-top:40px; text-align:center; }
+  #end .price { font-size:120px; font-weight:900; color:var(--gold2); margin-top:10px; }
+  #end .price .tx { font-size:52px; font-weight:700; color:#c9cfd6; }
+  #end .url { margin-top:40px; font-size:56px; font-weight:700; padding:22px 50px; border:3px solid var(--gold); border-radius:999px; color:var(--gold2); }
+  #end .es { margin-top:34px; font-size:38px; color:#c9cfd6; }
+  /* placeholder presenter (preview only) */
+  #ph { display:none; inset:0; }
+  body.preview #ph { display:block; }
+  #ph .head { position:absolute; left:390px; top:520px; width:300px; height:360px; border-radius:50%; background:#55606c; }
+  #ph .body { position:absolute; left:240px; top:860px; width:600px; height:1100px; border-radius:300px 300px 0 0; background:#55606c; }
+  #ph .lbl { position:absolute; left:0; right:0; top:420px; text-align:center; color:#9aa5b1; font-size:40px; }
+</style></head>
+<body>
+<div class="layer" id="ph"><div class="lbl">talking presenter video goes here</div><div class="head"></div><div class="body"></div></div>
+
+<div class="el" id="title"><div class="l1">New year.</div><div class="l2">New books.</div></div>
+
+<div class="el card" id="chip"><div id="cal"><div class="m">JAN</div><div class="d">1</div></div><div>Self-employed<br>in Canada?</div></div>
+
+<div class="el card" id="prov"><h3>Works in every province &amp; territory</h3><div class="grid" id="grid"></div></div>
+
+<div class="el" id="tax"><div class="t">GST</div><div class="t">HST</div><div class="t">PST</div><div class="t">QST</div></div>
+
+<div class="el card" id="chart"><h3>Your profit, every month</h3><div id="bars"></div>
+  <div id="setaside"><span>Tax to set aside</span><span id="amt">$0</span></div></div>
+
+<div class="el card" id="badge"><div class="big">15+</div><div class="small">years of bookkeeping<br>experience as a team</div></div>
+
+<div class="el" id="cap"></div>
+
+<div class="el" id="end"><img src="dl/logo.png"><div class="kit">Canada Bookkeeping Kit</div><div class="price">$109.90 <span class="tx">+ taxes</span></div>
+  <div class="url">metarithmika.ca/kits</div><div class="es">Servicio en español · English · Ελληνικά</div></div>
+
+<script>
+const PROV = ['AB','BC','MB','NB','NL','NS','NT','NU','ON','PE','QC','SK','YT'];
+const grid = document.getElementById('grid');
+PROV.forEach(p => { const d = document.createElement('div'); d.className='p'; d.textContent=p; grid.appendChild(d); });
+const BARS = [.35,.42,.55,.5,.62,.7,.66,.78,.74,.85,.9,1];
+const bars = document.getElementById('bars');
+BARS.forEach(() => { const d=document.createElement('div'); d.className='b'; bars.appendChild(d); });
+
+// Script timing (seconds). Adjust to the real recording with window.TIMING if needed.
+const CAPS = [
+  [0.0, 2.9, 'New year, <b>new start.</b>'],
+  [2.9, 7.8, 'If you are <b>self-employed in Canada</b>, this is the best week to set up your books.'],
+  [7.8, 10.8, 'Our bookkeeping kit works in <b>every province.</b>'],
+  [10.8, 15.1, 'Choose your province, and it knows your <b>GST, HST, PST or QST.</b>'],
+  [15.1, 20.6, 'It shows your <b>profit every month</b>, and how much to keep aside for tax.'],
+  [20.6, 24.6, 'Made by Metarithmika: <b>15 years</b> of bookkeeping experience as a team.'],
+  [24.6, 25.5, 'Link in the bio.'],
+];
+const S = { title:[0,2.9], chip:[2.9,7.8], prov:[7.8,12.2], tax:[12.2,15.1], chart:[15.1,20.6], badge:[20.6,24.6], end:[25.5,28.2] };
+
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease = x => 1-Math.pow(1-clamp(x),3);
+const back = x => { x=clamp(x); const c=1.70158; return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2); };
+// in/out envelope: 0.35 s in, 0.3 s out
+function env(t,[a,b],inn=.35,out=.3){ if(t<a||t>b) return 0; return Math.min(ease((t-a)/inn), ease((b-t)/out)); }
+const $ = id => document.getElementById(id);
+
+window.render = function(t){
+  // title
+  let e = env(t,S.title); $('title').style.opacity=e; $('title').style.transform=`translateY(${(1-e)*-60}px) scale(${.9+.1*back((t-S.title[0])/.5)})`;
+  // chip
+  e = env(t,S.chip); $('chip').style.opacity=e; $('chip').style.transform=`translateX(${(1-e)*-200}px)`;
+  // provinces
+  e = env(t,S.prov); $('prov').style.opacity=e; $('prov').style.transform=`translateY(${(1-e)*120}px)`;
+  document.querySelectorAll('.p').forEach((d,i)=>{ const st=S.prov[0]+.4+i*.17; const k=clamp((t-st)/.25);
+    d.style.opacity=e*k; d.style.transform=`scale(${.4+.6*back((t-st)/.35)})`;
+    const idx = ((Math.floor((t-S.prov[0]-2.8)/.22))%13+13)%13; d.classList.toggle('on', t>S.prov[0]+2.8 && i===idx); });
+  // tax pills
+  e = env(t,S.tax); $('tax').style.opacity = e>0?1:0;
+  document.querySelectorAll('.t').forEach((d,i)=>{ const st=S.tax[0]+.2+i*.45; const k=Math.min(ease((t-st)/.3), ease((S.tax[1]-t)/.3));
+    d.style.opacity = t<st?0:k; d.style.transform=`scale(${.5+.5*back((t-st)/.4)}) rotate(${(1-clamp((t-st)/.4))*-8}deg)`; });
+  // chart
+  e = env(t,S.chart); $('chart').style.opacity=e; $('chart').style.transform=`translateY(${(1-e)*120}px)`;
+  document.querySelectorAll('.b').forEach((d,i)=>{ const st=S.chart[0]+.3+i*.12; d.style.height = (BARS[i]*250*ease((t-st)/.5))+'px'; });
+  const amt = Math.round(11008*ease((t-S.chart[0]-1.8)/1.6)); $('amt').textContent = '$'+amt.toLocaleString('en-CA');
+  // badge
+  e = env(t,S.badge); $('badge').style.opacity=e; $('badge').style.transform=`scale(${t<S.badge[0]?0.6:.6+.4*back((t-S.badge[0])/.5)})`;
+  // end card
+  e = env(t,S.end,.5,.01); $('end').style.opacity=e;
+  $('end').querySelector('img').style.transform=`scale(${.8+.2*back((t-S.end[0])/.6)})`;
+  // captions
+  const c = CAPS.find(([a,b])=>t>=a&&t<b);
+  $('cap').style.opacity = (c && t<S.end[0]) ? 1 : 0; if (c) $('cap').innerHTML = c[2];
+};
+if (location.search.includes('preview')) document.body.classList.add('preview');
+window.render(Number(new URLSearchParams(location.search).get('t')||0));
+</script>
+</body></html>
