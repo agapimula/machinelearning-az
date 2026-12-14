@@ -1,0 +1,82 @@
+{
+ "hasVoice": true,
+ "d": [
+  9.9,
+  23.92,
+  17.7,
+  14.21,
+  12.9,
+  11.9,
+  26.58,
+  11.02,
+  9.96,
+  8.31
+ ],
+ "text": [
+  "Welcome! You don't need to be good with numbers to use this kit. You type a few things, and the file does the math. Let's set it up in six easy steps.",
+  "You get two files. The blank file is yours to use. The example file is already filled in, so you can see how it looks. Now look at the tabs at the bottom. Gold tabs are for you to fill in. Dark tabs are done for you. You only read them. And inside a gold tab, type only in the yellow boxes. The grey boxes fill in by themselves.",
+  "Step one. Open the Setup tab. Choose your province from the list. Then choose your type of business. If you work for yourself and you don't have a company, choose sole proprietor. Then choose the year. For the first day of your year, most people use January first.",
+  "Step two. Sales tax. If you have a tax number and you charge it, choose yes. If you don't, choose no. Then pick how often you report it: every month, every three months, or once a year.",
+  "Step three. Every time you get paid, go to the Income tab and add one line. Write the date, who paid you, and the amount. Choose the tax type from the list, and the file adds the tax for you.",
+  "Every time you buy something for your business, go to the Expenses tab and add one line. Copy the total and the tax from your receipt, and choose a category from the list. And keep the receipt.",
+  "Step four. Two extra tabs, only if you need them. Do you drive for work? Write your trips in the Vehicle Log. Do you work from home? Fill in Home Office once a year. One important rule: write each bill in one place only. Bills for your home, like rent, electricity, water and internet, go in Home Office. Do not put them in Expenses too, or they are counted twice.",
+  "Step five. Once a month, open the Dashboard. You don't type anything here. It shows how much money you made, and how much to keep aside for taxes, so there are no surprises.",
+  "Step six. At the end of the year, open the Year-End Pack. Everything is already added up for you. Send this page to your accountant. And that's it!",
+  "Stuck? Call us at Metarithmika, or book a free call on our website. We are happy to help."
+ ],
+ "cues": [
+  [
+   6.89
+  ],
+  [
+   1.81,
+   4.41,
+   8.85,
+   11.39,
+   13.75,
+   16.75,
+   18.85,
+   21.63
+  ],
+  [
+   1.15,
+   2.85,
+   7.05,
+   11.75
+  ],
+  [
+   1.63,
+   2.62,
+   6.32,
+   8.58
+  ],
+  [
+   2.77,
+   5.11,
+   8.57
+  ],
+  [
+   2.47,
+   5.53,
+   8.29,
+   10.23
+  ],
+  [
+   4.13,
+   7.91,
+   12.09
+  ],
+  [
+   2.15,
+   3.53,
+   4.81,
+   6.97
+  ],
+  [
+   2.55,
+   4.31,
+   6.67
+  ],
+  []
+ ]
+}
